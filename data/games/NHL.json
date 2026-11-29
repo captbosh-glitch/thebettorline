@@ -1324,6 +1324,67 @@
       }
     }
   },
+  "3Y96qFGzDQMr6jESqn2W": {
+    "league_id": "NHL",
+    "starts_at": "2026-12-01T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-30T00:30:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-01T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CF0A2C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CF0A2C"
+        },
+        "names": {
+          "long": "Chicago Blackhawks",
+          "medium": "Blackhawks",
+          "short": "CHI"
+        },
+        "statEntityID": "away",
+        "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#041E41",
+          "primaryContrast": "#8E9090",
+          "secondary": "#8E9090",
+          "secondaryContrast": "#041E41"
+        },
+        "names": {
+          "long": "Winnipeg Jets",
+          "medium": "Jets",
+          "short": "WPG"
+        },
+        "statEntityID": "home",
+        "teamID": "WINNIPEG_JETS_NHL"
+      }
+    }
+  },
   "3uGHZZZuC8Hs4YaYfYCa": {
     "league_id": "NHL",
     "starts_at": "2026-10-03T01:00:00.000Z",
@@ -2885,6 +2946,61 @@
         },
         "statEntityID": "home",
         "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      }
+    }
+  },
+  "9n1nMqVmX7pkS4LMZqPQ": {
+    "league_id": "NHL",
+    "starts_at": "2026-12-01T02:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-30T02:30:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-01T02:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#AF1E2D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#192168",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Montr\u00e9al Canadiens",
+          "medium": "Canadiens",
+          "short": "MTL"
+        },
+        "statEntityID": "away",
+        "teamID": "MONTREAL_CANADIENS_NHL"
+      },
+      "home": {
+        "names": {
+          "long": "Utah Mammoth",
+          "medium": "Mammoth",
+          "short": "UTA"
+        },
+        "statEntityID": "home",
+        "teamID": "UTAH_HOCKEY_CLUB_NHL"
       }
     }
   },
@@ -4691,6 +4807,67 @@
       }
     }
   },
+  "J0Bafyg87D5MX7gXGvYp": {
+    "league_id": "NHL",
+    "starts_at": "2026-11-29T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-29T20:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-11-29T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#024930",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#AF1E24",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Minnesota Wild",
+          "medium": "Wild",
+          "short": "MIN"
+        },
+        "statEntityID": "away",
+        "teamID": "MINNESOTA_WILD_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CF0A2C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CF0A2C"
+        },
+        "names": {
+          "long": "Chicago Blackhawks",
+          "medium": "Blackhawks",
+          "short": "CHI"
+        },
+        "statEntityID": "home",
+        "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      }
+    }
+  },
   "J0w4ejp6VwQ6P1f4mjfp": {
     "league_id": "NHL",
     "starts_at": "2026-11-15T00:00:00.000Z",
@@ -5585,6 +5762,67 @@
         },
         "statEntityID": "home",
         "teamID": "SAN_JOSE_SHARKS_NHL"
+      }
+    }
+  },
+  "MQaWUn3XUi9abHCvEIC1": {
+    "league_id": "NHL",
+    "starts_at": "2026-12-01T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-30T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-01T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CC0000",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CC0000"
+        },
+        "names": {
+          "long": "Carolina Hurricanes",
+          "medium": "Hurricanes",
+          "short": "CAR"
+        },
+        "statEntityID": "away",
+        "teamID": "CAROLINA_HURRICANES_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0069AA",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#D31245",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "New York Rangers",
+          "medium": "Rangers",
+          "short": "NYR"
+        },
+        "statEntityID": "home",
+        "teamID": "NEW_YORK_RANGERS_NHL"
       }
     }
   },
@@ -6966,6 +7204,65 @@
         },
         "statEntityID": "home",
         "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      }
+    }
+  },
+  "SWxa4bYzETnreOrsqJaE": {
+    "league_id": "NHL",
+    "starts_at": "2026-11-29T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-11-29T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#001F5B",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#008852",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Vancouver Canucks",
+          "medium": "Canucks",
+          "short": "VAN"
+        },
+        "statEntityID": "away",
+        "teamID": "VANCOUVER_CANUCKS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#111111",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#111111"
+        },
+        "names": {
+          "long": "Boston Bruins",
+          "medium": "Bruins",
+          "short": "BOS"
+        },
+        "statEntityID": "home",
+        "teamID": "BOSTON_BRUINS_NHL"
       }
     }
   },
@@ -10488,6 +10785,67 @@
       }
     }
   },
+  "gdI1evtfy2oWqTWanKLz": {
+    "league_id": "NHL",
+    "starts_at": "2026-12-01T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-30T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-01T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#002654",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Columbus Blue Jackets",
+          "medium": "Blue Jackets",
+          "short": "CBJ"
+        },
+        "statEntityID": "away",
+        "teamID": "COLUMBUS_BLUE_JACKETS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#000000",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Pittsburgh Penguins",
+          "medium": "Penguins",
+          "short": "PIT"
+        },
+        "statEntityID": "home",
+        "teamID": "PITTSBURGH_PENGUINS_NHL"
+      }
+    }
+  },
   "hYVFpxGQ8VJoF4NhZYag": {
     "league_id": "NHL",
     "starts_at": "2026-11-08T18:00:00.000Z",
@@ -11927,6 +12285,67 @@
       }
     }
   },
+  "n4R1wHjK4jLyQ6JtffYf": {
+    "league_id": "NHL",
+    "starts_at": "2026-12-01T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-11-30T00:30:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-01T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#F74902",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#F74902"
+        },
+        "names": {
+          "long": "Philadelphia Flyers",
+          "medium": "Flyers",
+          "short": "PHI"
+        },
+        "statEntityID": "away",
+        "teamID": "PHILADELPHIA_FLYERS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#002868",
+          "secondary": "#002868",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Toronto Maple Leafs",
+          "medium": "Maple Leafs",
+          "short": "TOR"
+        },
+        "statEntityID": "home",
+        "teamID": "TORONTO_MAPLE_LEAFS_NHL"
+      }
+    }
+  },
   "n4dL5YfCT962rURkmyIj": {
     "league_id": "NHL",
     "starts_at": "2026-10-16T00:00:00.000Z",
@@ -12529,6 +12948,65 @@
         },
         "statEntityID": "home",
         "teamID": "NEW_YORK_RANGERS_NHL"
+      }
+    }
+  },
+  "pIy2NFNddmNrPrVGap34": {
+    "league_id": "NHL",
+    "starts_at": "2026-11-30T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-11-30T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Ottawa Senators",
+          "medium": "Senators",
+          "short": "OTT"
+        },
+        "statEntityID": "away",
+        "teamID": "OTTAWA_SENATORS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFB81C",
+          "primaryContrast": "#041E42",
+          "secondary": "#041E42",
+          "secondaryContrast": "#FFB81C"
+        },
+        "names": {
+          "long": "Nashville Predators",
+          "medium": "Predators",
+          "short": "NSH"
+        },
+        "statEntityID": "home",
+        "teamID": "NASHVILLE_PREDATORS_NHL"
       }
     }
   },

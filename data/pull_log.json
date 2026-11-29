@@ -1155,5 +1155,46 @@
     "pull_time_label": "09:00",
     "trigger": "schedule",
     "ts": "2026-11-27T14:13:06Z"
+  },
+  {
+    "api_calls_used": 7,
+    "errors": [],
+    "is_morning": false,
+    "leagues": [
+      {
+        "games_found": 5,
+        "league_id": "NFL",
+        "snapshot_rows": 120
+      },
+      {
+        "games_found": 0,
+        "league_id": "NCAAF",
+        "snapshot_rows": 0
+      },
+      {
+        "games_found": 17,
+        "league_id": "NBA",
+        "snapshot_rows": 240
+      },
+      {
+        "games_found": 49,
+        "league_id": "NCAAB",
+        "snapshot_rows": 896
+      },
+      {
+        "games_found": 8,
+        "league_id": "NHL",
+        "snapshot_rows": 130
+      },
+      {
+        "games_found": 0,
+        "league_id": "MLB",
+        "snapshot_rows": 0
+      }
+    ],
+    "note": null,
+    "pull_time_label": "14:00",
+    "trigger": "schedule",
+    "ts": "2026-11-29T18:54:22Z"
   }
 ]
