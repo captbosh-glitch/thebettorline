@@ -2612,20 +2612,24 @@
     "ml": {
       "close": {
         "source": "last_pulled",
-        "timestamp": "2026-11-29T18:54:22Z",
-        "value": 0.6047430830039525
+        "timestamp": "2026-11-30T23:17:23Z",
+        "value": 0.6233894945490586
       },
       "consensus_history": [
         {
           "timestamp": "2026-11-29T18:54:22Z",
           "value": 0.6047430830039525
+        },
+        {
+          "timestamp": "2026-11-30T23:17:23Z",
+          "value": 0.6233894945490586
         }
       ],
       "current": {
-        "timestamp": "2026-11-29T18:54:22Z",
-        "value": 0.6047430830039525
+        "timestamp": "2026-11-30T23:17:23Z",
+        "value": 0.6233894945490586
       },
-      "movement_vs_opener_pp": 0.0,
+      "movement_vs_opener_pp": 1.86,
       "opener": {
         "books_count": 9,
         "timestamp": "2026-11-29T18:54:22Z",
@@ -2635,17 +2639,21 @@
     "ou": {
       "close": {
         "source": "last_pulled",
-        "timestamp": "2026-11-29T18:54:22Z",
+        "timestamp": "2026-11-30T23:17:23Z",
         "value": 43.5
       },
       "consensus_history": [
         {
           "timestamp": "2026-11-29T18:54:22Z",
           "value": 43.5
+        },
+        {
+          "timestamp": "2026-11-30T23:17:23Z",
+          "value": 43.5
         }
       ],
       "current": {
-        "timestamp": "2026-11-29T18:54:22Z",
+        "timestamp": "2026-11-30T23:17:23Z",
         "value": 43.5
       },
       "movement_vs_opener_pts": 0.0,
@@ -2658,20 +2666,24 @@
     "sp": {
       "close": {
         "source": "last_pulled",
-        "timestamp": "2026-11-29T18:54:22Z",
-        "value": -3.0
+        "timestamp": "2026-11-30T23:17:23Z",
+        "value": -3.5
       },
       "consensus_history": [
         {
           "timestamp": "2026-11-29T18:54:22Z",
           "value": -3.0
+        },
+        {
+          "timestamp": "2026-11-30T23:17:23Z",
+          "value": -3.5
         }
       ],
       "current": {
-        "timestamp": "2026-11-29T18:54:22Z",
-        "value": -3.0
+        "timestamp": "2026-11-30T23:17:23Z",
+        "value": -3.5
       },
-      "movement_vs_opener_pts": 0.0,
+      "movement_vs_opener_pts": -0.5,
       "opener": {
         "books_count": 8,
         "timestamp": "2026-11-29T18:54:22Z",

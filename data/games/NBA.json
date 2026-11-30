@@ -1158,6 +1158,130 @@
       }
     }
   },
+  "71olivMJEcn0lOnIMgIF": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#00275D",
+          "primaryContrast": "#FFC633",
+          "secondary": "#FFC633",
+          "secondaryContrast": "#00275D"
+        },
+        "names": {
+          "location": "Indiana",
+          "long": "Indiana Pacers",
+          "medium": "Pacers",
+          "short": "IND"
+        },
+        "statEntityID": "away",
+        "teamID": "INDIANA_PACERS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#871539",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Cleveland",
+          "long": "Cleveland Cavaliers",
+          "medium": "Cavaliers",
+          "short": "CLE"
+        },
+        "statEntityID": "home",
+        "teamID": "CLEVELAND_CAVALIERS_NBA"
+      }
+    }
+  },
+  "7mJYAFpaa8Yaq0YBVmAv": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-12-02T04:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-02T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#002B5C",
+          "primaryContrast": "#F9A01B",
+          "secondary": "#F9A01B",
+          "secondaryContrast": "#002B5C"
+        },
+        "names": {
+          "location": "Utah",
+          "long": "Utah Jazz",
+          "medium": "Jazz",
+          "short": "UTA"
+        },
+        "statEntityID": "away",
+        "teamID": "UTAH_JAZZ_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FDB927",
+          "primaryContrast": "#000000",
+          "secondary": "#006BB6",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Golden State",
+          "long": "Golden State Warriors",
+          "medium": "Warriors",
+          "short": "GSW"
+        },
+        "statEntityID": "home",
+        "teamID": "GOLDEN_STATE_WARRIORS_NBA"
+      }
+    }
+  },
   "7mhQN16pLsaHgcUAHEpG": {
     "league_id": "NBA",
     "starts_at": "2026-11-05T00:30:00.000Z",
@@ -2194,6 +2318,67 @@
         },
         "statEntityID": "home",
         "teamID": "MINNESOTA_TIMBERWOLVES_NBA"
+      }
+    }
+  },
+  "EK3ry1GK3a9YcCGyChIv": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#6189B9",
+          "primaryContrast": "#000000",
+          "secondary": "#23375B",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Memphis",
+          "long": "Memphis Grizzlies",
+          "medium": "Grizzlies",
+          "short": "MEM"
+        },
+        "statEntityID": "away",
+        "teamID": "MEMPHIS_GRIZZLIES_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006BB6",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#ED174C",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Philadelphia",
+          "long": "Philadelphia 76ers",
+          "medium": "76ers",
+          "short": "PHI"
+        },
+        "statEntityID": "home",
+        "teamID": "PHILADELPHIA_76ERS_NBA"
       }
     }
   },
@@ -3276,6 +3461,7 @@
           "medium": "Wizards",
           "short": "WAS"
         },
+        "score": 0,
         "statEntityID": "away",
         "teamID": "WASHINGTON_WIZARDS_NBA"
       },
@@ -3292,6 +3478,7 @@
           "medium": "Hornets",
           "short": "CHA"
         },
+        "score": 0,
         "statEntityID": "home",
         "teamID": "CHARLOTTE_HORNETS_NBA"
       }
@@ -5377,6 +5564,67 @@
       }
     }
   },
+  "afiBrs2hSL3qv2FnKtJ0": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#006BB6",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F58426",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "New York",
+          "long": "New York Knicks",
+          "medium": "Knicks",
+          "short": "NYK"
+        },
+        "statEntityID": "away",
+        "teamID": "NEW_YORK_KNICKS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CE1141",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Chicago",
+          "long": "Chicago Bulls",
+          "medium": "Bulls",
+          "short": "CHI"
+        },
+        "statEntityID": "home",
+        "teamID": "CHICAGO_BULLS_NBA"
+      }
+    }
+  },
   "b8YPIWFdSStwTreLZ8qE": {
     "league_id": "NBA",
     "starts_at": "2026-11-09T02:00:00.000Z",
@@ -6944,6 +7192,7 @@
           "medium": "Nuggets",
           "short": "DEN"
         },
+        "score": 0,
         "statEntityID": "away",
         "teamID": "DENVER_NUGGETS_NBA"
       },
@@ -6960,6 +7209,7 @@
           "medium": "Pistons",
           "short": "DET"
         },
+        "score": 0,
         "statEntityID": "home",
         "teamID": "DETROIT_PISTONS_NBA"
       }
@@ -7150,6 +7400,67 @@
       }
     }
   },
+  "oEWUMGshNMKIf3Zeq5zD": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T01:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T01:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1141",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Toronto",
+          "long": "Toronto Raptors",
+          "medium": "Raptors",
+          "short": "TOR"
+        },
+        "statEntityID": "away",
+        "teamID": "TORONTO_RAPTORS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CE1141",
+          "secondary": "#CE1141",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Houston",
+          "long": "Houston Rockets",
+          "medium": "Rockets",
+          "short": "HOU"
+        },
+        "statEntityID": "home",
+        "teamID": "HOUSTON_ROCKETS_NBA"
+      }
+    }
+  },
   "ogZq1ereZiElcRbMLZjx": {
     "league_id": "NBA",
     "starts_at": "2026-11-05T00:30:00.000Z",
@@ -7269,6 +7580,69 @@
         },
         "statEntityID": "home",
         "teamID": "MILWAUKEE_BUCKS_NBA"
+      }
+    }
+  },
+  "p61AqoqXxuPdLp3bVxMe": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T04:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-12-02T03:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-02T04:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#005083",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#005083"
+        },
+        "names": {
+          "location": "Minnesota",
+          "long": "Minnesota Timberwolves",
+          "medium": "Timberwolves",
+          "short": "MIN"
+        },
+        "statEntityID": "away",
+        "teamID": "MINNESOTA_TIMBERWOLVES_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#F0163A",
+          "primaryContrast": "#000000",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#F0163A"
+        },
+        "names": {
+          "location": "Portland",
+          "long": "Portland Trail Blazers",
+          "medium": "Trail Blazers",
+          "short": "POR"
+        },
+        "statEntityID": "home",
+        "teamID": "PORTLAND_TRAIL_BLAZERS_NBA"
       }
     }
   },
@@ -8003,6 +8377,67 @@
         },
         "statEntityID": "home",
         "teamID": "WASHINGTON_WIZARDS_NBA"
+      }
+    }
+  },
+  "uUdBMbMecltUxhFmjVrK": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T02:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T02:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#006BB6",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#ED174C",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "LA",
+          "long": "Los Angeles Clippers",
+          "medium": "Clippers",
+          "short": "LAC"
+        },
+        "statEntityID": "away",
+        "teamID": "LA_CLIPPERS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#E56020",
+          "primaryContrast": "#1D1160",
+          "secondary": "#1D1160",
+          "secondaryContrast": "#E56020"
+        },
+        "names": {
+          "location": "Phoenix",
+          "long": "Phoenix Suns",
+          "medium": "Suns",
+          "short": "PHX"
+        },
+        "statEntityID": "home",
+        "teamID": "PHOENIX_SUNS_NBA"
       }
     }
   },
@@ -8863,6 +9298,67 @@
         },
         "statEntityID": "home",
         "teamID": "PHOENIX_SUNS_NBA"
+      }
+    }
+  },
+  "zDT2HiRUVjNjHjhmTW6h": {
+    "league_id": "NBA",
+    "starts_at": "2026-12-02T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-02T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#E03A3E",
+          "primaryContrast": "#000000",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#E03A3E"
+        },
+        "names": {
+          "location": "Atlanta",
+          "long": "Atlanta Hawks",
+          "medium": "Hawks",
+          "short": "ATL"
+        },
+        "statEntityID": "away",
+        "teamID": "ATLANTA_HAWKS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#98002E",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Miami",
+          "long": "Miami Heat",
+          "medium": "Heat",
+          "short": "MIA"
+        },
+        "statEntityID": "home",
+        "teamID": "MIAMI_HEAT_NBA"
       }
     }
   },
