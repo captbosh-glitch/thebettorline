@@ -1983,6 +1983,65 @@
       }
     }
   },
+  "ZEXRCQOB5vnw3EpEs1Zl": {
+    "league_id": "NFL",
+    "starts_at": "2026-12-11T01:15:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-11T01:15:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#3A0064",
+          "primaryContrast": "#FFC72B",
+          "secondary": "#FFC72B",
+          "secondaryContrast": "#3A0064"
+        },
+        "names": {
+          "long": "Minnesota Vikings",
+          "medium": "Vikings",
+          "short": "MIN"
+        },
+        "statEntityID": "away",
+        "teamID": "MINNESOTA_VIKINGS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0D244D",
+          "primaryContrast": "#B1B8BD",
+          "secondary": "#B1B8BD",
+          "secondaryContrast": "#0D244D"
+        },
+        "names": {
+          "long": "New England Patriots",
+          "medium": "Patriots",
+          "short": "NE"
+        },
+        "statEntityID": "home",
+        "teamID": "NEW_ENGLAND_PATRIOTS_NFL"
+      }
+    }
+  },
   "a1nMeHIfJC27CQg1Li1A": {
     "league_id": "NFL",
     "starts_at": "2026-10-04T17:00:00.000Z",
