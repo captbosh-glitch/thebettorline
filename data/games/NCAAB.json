@@ -297,6 +297,65 @@
       }
     }
   },
+  "0S7ODyhC5s3WrBiGAdKz": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T02:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T02:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#522D80",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F56600",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Clemson Tigers",
+          "medium": "Clemson",
+          "short": "CLEM"
+        },
+        "statEntityID": "away",
+        "teamID": "CLEMSON_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#E00122",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#E00122"
+        },
+        "names": {
+          "long": "Cincinnati",
+          "medium": "Cincinnati",
+          "short": "CIN"
+        },
+        "statEntityID": "home",
+        "teamID": "CINCINNATI_NCAAB"
+      }
+    }
+  },
   "0SM73lNe0ehKuYr5Q140": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-27T18:00:00.000Z",
@@ -440,6 +499,65 @@
         },
         "statEntityID": "home",
         "teamID": "MERCER_NCAAB"
+      }
+    }
+  },
+  "0Yn751cnUcNgfE4Nisa9": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#003366",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#1399D0",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Villanova Wildcats",
+          "medium": "Villanova",
+          "short": "VILL"
+        },
+        "statEntityID": "away",
+        "teamID": "VILLANOVA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#01245E",
+          "primaryContrast": "#6CACDD",
+          "secondary": "#6CACDD",
+          "secondaryContrast": "#01245E"
+        },
+        "names": {
+          "long": "Creighton",
+          "medium": "Creighton",
+          "short": "CREI"
+        },
+        "statEntityID": "home",
+        "teamID": "CREIGHTON_NCAAB"
       }
     }
   },
@@ -1277,6 +1395,65 @@
       }
     }
   },
+  "1asR0Bb4tPYXMNzNBFWj": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#919192",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#919192"
+        },
+        "names": {
+          "long": "Providence",
+          "medium": "Providence",
+          "short": "PROV"
+        },
+        "statEntityID": "away",
+        "teamID": "PROVIDENCE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#D44500",
+          "primaryContrast": "#000000",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#D44500"
+        },
+        "names": {
+          "long": "Syracuse",
+          "medium": "Syracuse",
+          "short": "SYR"
+        },
+        "statEntityID": "home",
+        "teamID": "SYRACUSE_NCAAB"
+      }
+    }
+  },
   "1cK0ZDD8XTa348omkZcS": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-11T01:00:00.000Z",
@@ -1368,6 +1545,57 @@
         },
         "statEntityID": "home",
         "teamID": "PRESBYTERIAN_NCAAB"
+      }
+    }
+  },
+  "1ffoilJq66qpRknfCm07": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T02:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T02:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Cal State Bakersfield Roadrunners",
+          "medium": "CS Bakersfield",
+          "short": "CSB"
+        },
+        "statEntityID": "away",
+        "teamID": "CAL_STATE_BAKERSFIELD_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#98012E",
+          "primaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Loyola Marymount Lions",
+          "medium": "Loyola Marymount",
+          "short": "LMU"
+        },
+        "statEntityID": "home",
+        "teamID": "LOYOLA_MARYMOUNT_NCAAB"
       }
     }
   },
@@ -2858,6 +3086,53 @@
       }
     }
   },
+  "3AIdRSLZqHTArMMQWALi": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Central Arkansas Bears",
+          "medium": "Central Arkansas",
+          "short": "CARK"
+        },
+        "statEntityID": "away",
+        "teamID": "CENTRAL_ARKANSAS_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Oral Roberts Golden Eagles",
+          "medium": "Oral Roberts",
+          "short": "ORU"
+        },
+        "statEntityID": "home",
+        "teamID": "ORAL_ROBERTS_NCAAB"
+      }
+    }
+  },
   "3CZpXWWPQvVj8DeUb1SK": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-20T22:30:00.000Z",
@@ -2908,6 +3183,55 @@
         },
         "statEntityID": "home",
         "teamID": "CANISIUS_NCAAB"
+      }
+    }
+  },
+  "3ETeZEQsLBzsV7zt99XL": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-12-19T19:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Chicago State",
+          "medium": "Chicago State",
+          "short": "CHS"
+        },
+        "statEntityID": "away",
+        "teamID": "CHICAGO_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "South Dakota Coyotes",
+          "medium": "South Dakota",
+          "short": "SDAK"
+        },
+        "statEntityID": "home",
+        "teamID": "SOUTH_DAKOTA_COYOTES_NCAAB"
       }
     }
   },
@@ -3020,6 +3344,165 @@
         },
         "statEntityID": "home",
         "teamID": "SOUTH_DAKOTA_ST_NCAAB"
+      }
+    }
+  },
+  "3Oh7IZeKlJs6DUOpnn6u": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Lamar Cardinals",
+          "medium": "Lamar",
+          "short": "LAM"
+        },
+        "statEntityID": "away",
+        "teamID": "LAMAR_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Texas A&M-Corpus Christi Islanders",
+          "medium": "Texas A&M-CC",
+          "short": "AMCC"
+        },
+        "statEntityID": "home",
+        "teamID": "TEXAS_AMCC_NCAAB"
+      }
+    }
+  },
+  "3QuYwrBosGBDCnyu8Aqo": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#041E42",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#041E42"
+        },
+        "names": {
+          "long": "Gonzaga Bulldogs",
+          "medium": "Gonzaga",
+          "short": "GONZ"
+        },
+        "statEntityID": "away",
+        "teamID": "GONZAGA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#154338",
+          "secondary": "#154338",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Michigan State Spartans",
+          "medium": "Michigan State",
+          "short": "MSU"
+        },
+        "statEntityID": "home",
+        "teamID": "MICHIGAN_STATE_NCAAB"
+      }
+    }
+  },
+  "3TLeuLDHWEz8vXdv04xA": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "New Haven Chargers",
+          "medium": "New Haven",
+          "short": "NEWH"
+        },
+        "statEntityID": "away",
+        "teamID": "NEW_HAVEN_CHARGERS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#8C2232",
+          "primaryContrast": "#CCBE99",
+          "secondary": "#CCBE99",
+          "secondaryContrast": "#8C2232"
+        },
+        "names": {
+          "long": "Boston College",
+          "medium": "Boston College",
+          "short": "BC"
+        },
+        "statEntityID": "home",
+        "teamID": "BOSTON_COLLEGE_NCAAB"
       }
     }
   },
@@ -4661,6 +5144,53 @@
       }
     }
   },
+  "5htqRRrcZQDNnkmA0EPE": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Southeast Missouri State",
+          "medium": "SE Missouri St",
+          "short": "SEMO"
+        },
+        "statEntityID": "away",
+        "teamID": "SOUTHEAST_MISSOURI_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Lipscomb",
+          "medium": "Lipscomb",
+          "short": "LIP"
+        },
+        "statEntityID": "home",
+        "teamID": "LIPSCOMB_NCAAB"
+      }
+    }
+  },
   "5nCouxa8tFG0k99RIMvc": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T20:00:00.000Z",
@@ -5716,6 +6246,65 @@
       }
     }
   },
+  "7OatLIVXNVkGYrqS9nV7": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#C92A39",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#C92A39"
+        },
+        "names": {
+          "long": "Houston Cougars",
+          "medium": "Houston",
+          "short": "HOU"
+        },
+        "statEntityID": "away",
+        "teamID": "HOUSTON_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#782F40",
+          "primaryContrast": "#CEB888",
+          "secondary": "#CEB888",
+          "secondaryContrast": "#782F40"
+        },
+        "names": {
+          "long": "Florida State",
+          "medium": "Florida St",
+          "short": "FSU"
+        },
+        "statEntityID": "home",
+        "teamID": "FLORIDA_STATE_NCAAB"
+      }
+    }
+  },
   "7VQhiP7K54ChCwPEMbbB": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-20T21:30:00.000Z",
@@ -6237,6 +6826,53 @@
       }
     }
   },
+  "84X7i1O8klTpu7tCZjOH": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Radford Highlanders",
+          "medium": "Radford",
+          "short": "RAD"
+        },
+        "statEntityID": "away",
+        "teamID": "RADFORD_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "UNC Wilmington Seahawks",
+          "medium": "UNC Wilmington",
+          "short": "UNCW"
+        },
+        "statEntityID": "home",
+        "teamID": "UNC_WILMINGTON_NCAAB"
+      }
+    }
+  },
   "8CdRXRlkDJhHKmZbAGo2": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-08T18:00:00.000Z",
@@ -6633,6 +7269,53 @@
         },
         "statEntityID": "home",
         "teamID": "SAINT_JOSEPHS_NCAAB"
+      }
+    }
+  },
+  "8nfMch33eTu1rabIUar4": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Western Carolina Catamounts",
+          "medium": "Western Carolina",
+          "short": "WCU"
+        },
+        "statEntityID": "away",
+        "teamID": "WESTERN_CAROLINA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Furman Paladins",
+          "medium": "Furman",
+          "short": "FUR"
+        },
+        "statEntityID": "home",
+        "teamID": "FURMAN_NCAAB"
       }
     }
   },
@@ -7037,6 +7720,59 @@
         },
         "statEntityID": "home",
         "teamID": "ARKANSAS_LITTLE_ROCK_NCAAB"
+      }
+    }
+  },
+  "9dAkXRSBe4D8lRwu1o7n": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Monmouth",
+          "medium": "Monmouth",
+          "short": "MONM"
+        },
+        "statEntityID": "away",
+        "teamID": "MONMOUTH_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#004B8D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#B30838",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Pennsylvania Quakers",
+          "medium": "Pennsylvania",
+          "short": "PENN"
+        },
+        "statEntityID": "home",
+        "teamID": "PENN_NCAAB"
       }
     }
   },
@@ -7523,6 +8259,100 @@
       }
     }
   },
+  "AHVBJCUjMsTf1JQuCc8Z": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:33:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:33:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Coastal Carolina Chanticleers",
+          "medium": "Coastal Carolina",
+          "short": "CCAR"
+        },
+        "statEntityID": "away",
+        "teamID": "COASTAL_CAROLINA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Troy State Trojans",
+          "medium": "Troy",
+          "short": "TROY"
+        },
+        "statEntityID": "home",
+        "teamID": "TROY_NCAAB"
+      }
+    }
+  },
+  "AJlNtDwoV9thWsULd90c": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Central Connecticut State",
+          "medium": "C Connecticut St.",
+          "short": "CCSU"
+        },
+        "statEntityID": "away",
+        "teamID": "CENTRAL_CONNECTICUT_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Fordham Rams",
+          "medium": "Fordham",
+          "short": "FOR"
+        },
+        "statEntityID": "home",
+        "teamID": "FORDHAM_NCAAB"
+      }
+    }
+  },
   "AM4GG4DOEauhfWXMM2lz": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-25T22:00:00.000Z",
@@ -7770,6 +8600,67 @@
       }
     }
   },
+  "AWrDdz6oaWaGN4AvCR4z": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:45:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2026-12-19T20:30:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2026-12-19T20:45:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#EAAA00",
+          "primaryContrast": "#002855",
+          "secondary": "#002855",
+          "secondaryContrast": "#EAAA00"
+        },
+        "names": {
+          "long": "West Virginia",
+          "medium": "West Virginia",
+          "short": "WVU"
+        },
+        "statEntityID": "away",
+        "teamID": "WEST_VIRGINIA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#221E1F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#927235",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Wake Forest Demon Deacons",
+          "medium": "Wake Forest",
+          "short": "WAKE"
+        },
+        "statEntityID": "home",
+        "teamID": "WAKE_FOREST_NCAAB"
+      }
+    }
+  },
   "AX31CWvXhIPBqMWyoHCJ": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-14T19:00:00.000Z",
@@ -7923,6 +8814,53 @@
       }
     }
   },
+  "AfixVoq64zvPT0DauZGz": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Presbyterian",
+          "medium": "Presbyterian",
+          "short": "PRE"
+        },
+        "statEntityID": "away",
+        "teamID": "PRESBYTERIAN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Navy Midshipmen",
+          "medium": "Navy",
+          "short": "NAVY"
+        },
+        "statEntityID": "home",
+        "teamID": "NAVY_NCAAB"
+      }
+    }
+  },
   "AjvrGrTc6hnin39mLyQn": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-25T00:00:00.000Z",
@@ -7973,6 +8911,124 @@
         },
         "statEntityID": "home",
         "teamID": "OHIO_STATE_NCAAB"
+      }
+    }
+  },
+  "Anwfxe80snS9gwmYaep0": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-21T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-21T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#E94922",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#E94922"
+        },
+        "names": {
+          "long": "Illinois Fighting Illini",
+          "medium": "Illinois",
+          "short": "ILL"
+        },
+        "statEntityID": "away",
+        "teamID": "ILLINOIS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#E7A613",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#E7A613"
+        },
+        "names": {
+          "long": "Missouri Tigers",
+          "medium": "Missouri",
+          "short": "MIZZ"
+        },
+        "statEntityID": "home",
+        "teamID": "MISSOURI_NCAAB"
+      }
+    }
+  },
+  "ApJhgAR6ZCIDBF1f64So": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#4F2C1D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FE5000",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Bowling Green Falcons",
+          "medium": "Bowling Green",
+          "short": "BGSU"
+        },
+        "statEntityID": "away",
+        "teamID": "BOWLING_GREEN_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#1A2652",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#61584B",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Akron Zips",
+          "medium": "Akron",
+          "short": "AKR"
+        },
+        "statEntityID": "home",
+        "teamID": "AKRON_NCAAB"
       }
     }
   },
@@ -8176,6 +9232,106 @@
       }
     }
   },
+  "AzS1dGKAshScP8H2UaKh": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#BA0C2F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Ball State Cardinals",
+          "medium": "Ball State",
+          "short": "BALL"
+        },
+        "statEntityID": "away",
+        "teamID": "BALL_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Miami (OH) RedHawks",
+          "medium": "Miami Ohio",
+          "short": "M-OH"
+        },
+        "statEntityID": "home",
+        "teamID": "MIAMI_OHIO_NCAAB"
+      }
+    }
+  },
+  "B1xdCtZOuRkquKZqb69s": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Mercer Bears",
+          "medium": "Mercer",
+          "short": "MER"
+        },
+        "statEntityID": "away",
+        "teamID": "MERCER_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Chattanooga Mocs",
+          "medium": "Chattanooga",
+          "short": "CHAT"
+        },
+        "statEntityID": "home",
+        "teamID": "CHATTANOOGA_NCAAB"
+      }
+    }
+  },
   "B2V5JLFujyB2bGDkM5Qx": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-11T00:00:00.000Z",
@@ -8323,6 +9479,65 @@
       }
     }
   },
+  "BG2AEVs6fMjLdbKVJ5Mg": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-21T01:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-21T01:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#003366",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#807F84",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Nevada Wolf Pack",
+          "medium": "Nevada",
+          "short": "NEV"
+        },
+        "statEntityID": "away",
+        "teamID": "NEVADA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FDBA0B",
+          "primaryContrast": "#582931",
+          "secondary": "#582931",
+          "secondaryContrast": "#FDBA0B"
+        },
+        "names": {
+          "long": "Loyola Chicago",
+          "medium": "Loyola Chicago",
+          "short": "L-IL"
+        },
+        "statEntityID": "home",
+        "teamID": "LOYOLA_CHICAGO_NCAAB"
+      }
+    }
+  },
   "BGc3WZYwhV3dqK5O0UDV": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T00:30:00.000Z",
@@ -8420,6 +9635,59 @@
         },
         "statEntityID": "home",
         "teamID": "WESTERN_KENTUCKY_NCAAB"
+      }
+    }
+  },
+  "BIcRJszA4kbikRM3BEYW": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Southern Univ.",
+          "medium": "Southern Univ.",
+          "short": "SOU"
+        },
+        "statEntityID": "away",
+        "teamID": "SOUTHERN_UNIV_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#003262",
+          "primaryContrast": "#F8C655",
+          "secondary": "#F8C655",
+          "secondaryContrast": "#003262"
+        },
+        "names": {
+          "long": "California Golden Bears",
+          "medium": "California",
+          "short": "CAL"
+        },
+        "statEntityID": "home",
+        "teamID": "CALIFORNIA_NCAAB"
       }
     }
   },
@@ -9309,6 +10577,51 @@
       }
     }
   },
+  "CZv0ygqI61HfFvisT82c": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "West Florida Argonauts",
+          "short": "UWFL"
+        },
+        "statEntityID": "away",
+        "teamID": "WEST_FLORIDA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "West Georgia Wolves",
+          "short": "WGEO"
+        },
+        "statEntityID": "home",
+        "teamID": "WEST_GEORGIA_NCAAB"
+      }
+    }
+  },
   "ChrwVTj1KnfDkZFUAUzp": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-07T19:00:00.000Z",
@@ -9452,6 +10765,53 @@
         },
         "statEntityID": "home",
         "teamID": "PORTLAND_NCAAB"
+      }
+    }
+  },
+  "Ckr1c56YYdHR8BsHlmxN": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Sacramento State Hornets",
+          "medium": "Sacramento State",
+          "short": "SAC"
+        },
+        "statEntityID": "away",
+        "teamID": "SACRAMENTO_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Fresno State",
+          "medium": "Fresno St.",
+          "short": "FRES"
+        },
+        "statEntityID": "home",
+        "teamID": "FRESNO_STATE_NCAAB"
       }
     }
   },
@@ -9664,6 +11024,59 @@
         },
         "statEntityID": "home",
         "teamID": "WAKE_FOREST_NCAAB"
+      }
+    }
+  },
+  "CySUnmBVlqU1vG0idd4P": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Florida Atlantic Owls",
+          "medium": "FL Atlantic",
+          "short": "FAU"
+        },
+        "statEntityID": "away",
+        "teamID": "FLORIDA_ATLANTIC_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006A4D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#C7BC94",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Colorado State Rams",
+          "medium": "Colorado St.",
+          "short": "CSU"
+        },
+        "statEntityID": "home",
+        "teamID": "COLORADO_STATE_NCAAB"
       }
     }
   },
@@ -9967,6 +11380,112 @@
       }
     }
   },
+  "DM1NNRMsrpO1mC8wHHtt": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#164431",
+          "secondary": "#164431",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Portland State Vikings",
+          "medium": "Portland State",
+          "short": "PRST"
+        },
+        "statEntityID": "away",
+        "teamID": "PORTLAND_STATE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#108138",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F7E936",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Oregon",
+          "medium": "Oregon",
+          "short": "ORE"
+        },
+        "statEntityID": "home",
+        "teamID": "OREGON_NCAAB"
+      }
+    }
+  },
+  "DNxRNSW9b9u3kmkpBVig": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Morehead St Eagles",
+          "medium": "Morehead St.",
+          "short": "MORE"
+        },
+        "statEntityID": "away",
+        "teamID": "MOREHEAD_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "UNC Asheville",
+          "medium": "UNC Asheville",
+          "short": "UNCA"
+        },
+        "statEntityID": "home",
+        "teamID": "UNC_ASHEVILLE_NCAAB"
+      }
+    }
+  },
   "DTu03FTLNVoqBx3fJ4NO": {
     "league_id": "NCAAB",
     "starts_at": "2026-12-02T00:30:00.000Z",
@@ -10064,6 +11583,53 @@
         },
         "statEntityID": "home",
         "teamID": "PURDUE_NCAAB"
+      }
+    }
+  },
+  "DZU5MLF6DJl6ywC6YABd": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Manhattan Jaspers",
+          "medium": "Manhattan",
+          "short": "MAN"
+        },
+        "statEntityID": "away",
+        "teamID": "MANHATTAN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "New Hampshire Wildcats",
+          "medium": "New Hampshire",
+          "short": "UNH"
+        },
+        "statEntityID": "home",
+        "teamID": "NEW_HAMPSHIRE_NCAAB"
       }
     }
   },
@@ -10205,6 +11771,112 @@
         },
         "statEntityID": "home",
         "teamID": "KENNESAW_STATE_NCAAB"
+      }
+    }
+  },
+  "DlZU6eqX0bSttdusXdtn": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Lafayette College Leopards",
+          "medium": "Lafayette",
+          "short": "LAF"
+        },
+        "statEntityID": "away",
+        "teamID": "LAFAYETTE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#162952",
+          "secondary": "#162952",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Penn State",
+          "medium": "Penn State",
+          "short": "PSU"
+        },
+        "statEntityID": "home",
+        "teamID": "PENN_STATE_NCAAB"
+      }
+    }
+  },
+  "DmMcFOxgnMtK9nMmvkjX": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#99182E",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#99182E"
+        },
+        "names": {
+          "long": "Washington St Cougars",
+          "medium": "Washington St.",
+          "short": "WSU"
+        },
+        "statEntityID": "away",
+        "teamID": "WASHINGTON_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Seattle Redhawks",
+          "medium": "Seattle",
+          "short": "SEA"
+        },
+        "statEntityID": "home",
+        "teamID": "SEATTLE_NCAAB"
       }
     }
   },
@@ -11120,6 +12792,53 @@
       }
     }
   },
+  "EPS6bmNxfU4Ee8OMJ659": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "New Orleans Privateers",
+          "medium": "New Orleans",
+          "short": "UNO"
+        },
+        "statEntityID": "away",
+        "teamID": "NEW_ORLEANS_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Houston Baptist Huskies",
+          "medium": "Houston Baptist",
+          "short": "HCU"
+        },
+        "statEntityID": "home",
+        "teamID": "HOUSTON_CHRISTIAN_NCAAB"
+      }
+    }
+  },
   "EYLD5o2ahK9aRhcnVZAl": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-29T21:00:00.000Z",
@@ -11170,6 +12889,59 @@
         },
         "statEntityID": "home",
         "teamID": "EAST_TENNESSEE_NCAAB"
+      }
+    }
+  },
+  "EZRQzzuUQc3Izr67W4zo": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Mercyhurst Lakers",
+          "medium": "Mercyhurst",
+          "short": "MHU"
+        },
+        "statEntityID": "away",
+        "teamID": "MERCYHURST_LAKERS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#65190F",
+          "primaryContrast": "#F6D285",
+          "secondary": "#F6D285",
+          "secondaryContrast": "#65190F"
+        },
+        "names": {
+          "long": "St. Bonaventure Bonnies",
+          "medium": "St. Bonaventure",
+          "short": "SBON"
+        },
+        "statEntityID": "home",
+        "teamID": "ST_BONAVENTURE_NCAAB"
       }
     }
   },
@@ -13207,6 +14979,53 @@
       }
     }
   },
+  "GULugZuTEjqtJIJq1JSr": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "SE Louisiana",
+          "medium": "SE Louisiana",
+          "short": "SELA"
+        },
+        "statEntityID": "away",
+        "teamID": "SE_LOUISIANA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "East Texas A&M",
+          "medium": "A&M\u2013Commerce",
+          "short": "TAMC"
+        },
+        "statEntityID": "home",
+        "teamID": "TX_AM_COMMERCE_NCAAB"
+      }
+    }
+  },
   "GWF97TGKEmpJ3X8Ifjja": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-27T22:30:00.000Z",
@@ -14115,6 +15934,53 @@
       }
     }
   },
+  "HNr7xn2XfBLE5GRNZdWN": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "George Mason Patriots",
+          "medium": "George Mason",
+          "short": "GMU"
+        },
+        "statEntityID": "away",
+        "teamID": "GEORGE_MASON_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Towson",
+          "medium": "Towson",
+          "short": "TOWS"
+        },
+        "statEntityID": "home",
+        "teamID": "TOWSON_NCAAB"
+      }
+    }
+  },
   "HPCmVbKPQWq6pJ7bt2Pd": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-06T02:00:00.000Z",
@@ -14268,6 +16134,53 @@
       }
     }
   },
+  "HW5vdUOYMNgwxkHyCbO8": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Wyoming Cowboys",
+          "medium": "Wyoming",
+          "short": "WYO"
+        },
+        "statEntityID": "away",
+        "teamID": "WYOMING_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Portland",
+          "medium": "Portland Pilots",
+          "short": "PORT"
+        },
+        "statEntityID": "home",
+        "teamID": "PORTLAND_NCAAB"
+      }
+    }
+  },
   "HZ4OsXm2q9tlNrie8VsF": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T00:00:00.000Z",
@@ -14374,6 +16287,65 @@
       }
     }
   },
+  "Hfck50nKkgmNVFRLm7OW": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#00912A",
+          "primaryContrast": "#000000",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#00912A"
+        },
+        "names": {
+          "long": "Siena Saints",
+          "medium": "Siena",
+          "short": "SIE"
+        },
+        "statEntityID": "away",
+        "teamID": "SIENA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#90182B",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Colgate",
+          "medium": "Colgate",
+          "short": "COLG"
+        },
+        "statEntityID": "home",
+        "teamID": "COLGATE_NCAAB"
+      }
+    }
+  },
   "HjIsg0WRR4pOqeeAdCgd": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-14T00:00:00.000Z",
@@ -14475,6 +16447,53 @@
         },
         "statEntityID": "home",
         "teamID": "SMU_NCAAB"
+      }
+    }
+  },
+  "HyD647ZQACgNXvWDsniI": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Lehigh Mountain Hawks",
+          "medium": "Lehigh Mountain",
+          "short": "LEH"
+        },
+        "statEntityID": "away",
+        "teamID": "LEHIGH_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Florida International Golden Panthers",
+          "medium": "Florida Int.",
+          "short": "FIU"
+        },
+        "statEntityID": "home",
+        "teamID": "FLORIDA_INTERNATIONAL_NCAAB"
       }
     }
   },
@@ -14699,6 +16718,65 @@
         },
         "statEntityID": "home",
         "teamID": "WOFFORD_NCAAB"
+      }
+    }
+  },
+  "ITSIYjLHaYTvRBDrH18w": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#861F41",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#E87722",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Virginia Tech",
+          "medium": "Virginia Tech",
+          "short": "VT"
+        },
+        "statEntityID": "away",
+        "teamID": "VIRGINIA_TECH_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#B7A369",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#B7A369"
+        },
+        "names": {
+          "long": "UCF Knights",
+          "medium": "UCF",
+          "short": "UCF"
+        },
+        "statEntityID": "home",
+        "teamID": "UCF_NCAAB"
       }
     }
   },
@@ -15069,6 +17147,53 @@
       }
     }
   },
+  "JDZ51ghuODJ1p0KjhIO4": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Stonehill Skyhawks",
+          "medium": "Stonehill",
+          "short": "STNH"
+        },
+        "statEntityID": "away",
+        "teamID": "STONEHILL_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Massachusetts Minutemen",
+          "medium": "UMass",
+          "short": "MASS"
+        },
+        "statEntityID": "home",
+        "teamID": "UMASS_NCAAB"
+      }
+    }
+  },
   "JDpsB76nuqtDkf7ijabC": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-24T23:30:00.000Z",
@@ -15322,6 +17447,53 @@
       }
     }
   },
+  "JRvFMZhDQ8pwePMOiuaa": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Old Dominion Monarchs",
+          "medium": "Old Dominion",
+          "short": "ODU"
+        },
+        "statEntityID": "away",
+        "teamID": "OLD_DOMINION_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "South Alabama Jaguars",
+          "medium": "South Alabama",
+          "short": "USA"
+        },
+        "statEntityID": "home",
+        "teamID": "SOUTH_ALABAMA_NCAAB"
+      }
+    }
+  },
   "JSQdIM19FfJrzSYmGf8q": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-06T00:00:00.000Z",
@@ -15366,6 +17538,65 @@
         },
         "statEntityID": "home",
         "teamID": "MERRIMACK_WARRIORS_NCAAB"
+      }
+    }
+  },
+  "JVu3VqtLcoqp9KLMTUjW": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T01:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#2671AD",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#D24043",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "DePaul",
+          "medium": "DePaul",
+          "short": "DEP"
+        },
+        "statEntityID": "away",
+        "teamID": "DEPAUL_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CA1B45",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "St. John's Red Storm",
+          "medium": "St. John's",
+          "short": "SJU"
+        },
+        "statEntityID": "home",
+        "teamID": "ST_JOHNS_NY_NCAAB"
       }
     }
   },
@@ -15687,6 +17918,53 @@
       }
     }
   },
+  "JrwjpJNL4dWSmAOlYbct": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Bethune-Cookman",
+          "medium": "Bethune-Cookman",
+          "short": "COOK"
+        },
+        "statEntityID": "away",
+        "teamID": "BETHUNECOOKMAN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "North Texas Mean Green",
+          "medium": "North Texas",
+          "short": "UNT"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTH_TEXAS_NCAAB"
+      }
+    }
+  },
   "K36FK3OToF2or2TLwXr2": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-11T02:00:00.000Z",
@@ -15837,6 +18115,59 @@
         },
         "statEntityID": "home",
         "teamID": "SAN_DIEGO_TOREROS_NCAAB"
+      }
+    }
+  },
+  "KLUiEKzVSMFs6i3nP6iD": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Idaho State",
+          "medium": "Idaho State",
+          "short": "IDST"
+        },
+        "statEntityID": "away",
+        "teamID": "IDAHO_STATE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#005541",
+          "primaryContrast": "#FFC92A",
+          "secondary": "#FFC92A",
+          "secondaryContrast": "#005541"
+        },
+        "names": {
+          "long": "North Dakota State Bison",
+          "medium": "North Dakota State",
+          "short": "NDSU"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTH_DAKOTA_ST_NCAAB"
       }
     }
   },
@@ -18361,6 +20692,59 @@
       }
     }
   },
+  "NskHmIrrjIVFKvCCRmbV": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Niagara",
+          "medium": "Niagara",
+          "short": "NIAG"
+        },
+        "statEntityID": "away",
+        "teamID": "NIAGARA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#C3152C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#0E0244",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Duquesne",
+          "medium": "Duquesne",
+          "short": "DUQ"
+        },
+        "statEntityID": "home",
+        "teamID": "DUQUESNE_NCAAB"
+      }
+    }
+  },
   "NtWJwJMmulT89OTnK4VF": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-15T00:00:00.000Z",
@@ -18791,6 +21175,59 @@
       }
     }
   },
+  "OOB82UhVr8MYsbvhoRkI": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Quinnipiac",
+          "medium": "Quinnipiac",
+          "short": "QUIN"
+        },
+        "statEntityID": "away",
+        "teamID": "QUINNIPIAC_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#2968C5",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F2A900",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "UCLA Bruins",
+          "medium": "UCLA",
+          "short": "UCLA"
+        },
+        "statEntityID": "home",
+        "teamID": "UCLA_NCAAB"
+      }
+    }
+  },
   "OOeS7ex7HUTaXFBnQEsS": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-28T19:00:00.000Z",
@@ -19154,6 +21591,65 @@
         },
         "statEntityID": "home",
         "teamID": "SACRED_HEART_NCAAB"
+      }
+    }
+  },
+  "P3coc5h2nTfqLpKFITVV": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#E9B62B",
+          "primaryContrast": "#383534",
+          "secondary": "#383534",
+          "secondaryContrast": "#E9B62B"
+        },
+        "names": {
+          "long": "Georgia Tech",
+          "medium": "Georgia Tech",
+          "short": "GT"
+        },
+        "statEntityID": "away",
+        "teamID": "GEORGIA_TECH_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#14294B",
+          "primaryContrast": "#A3ABB9",
+          "secondary": "#A3ABB9",
+          "secondaryContrast": "#14294B"
+        },
+        "names": {
+          "long": "Butler",
+          "medium": "Butler",
+          "short": "BUT"
+        },
+        "statEntityID": "home",
+        "teamID": "BUTLER_NCAAB"
       }
     }
   },
@@ -20115,6 +22611,59 @@
       }
     }
   },
+  "Q2F8H8ZZ4ep4mNxc4TOb": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#000000",
+          "primaryContrast": "#FFB300",
+          "secondary": "#FFB300",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "VCU Rams",
+          "medium": "VCU",
+          "short": "VCU"
+        },
+        "statEntityID": "away",
+        "teamID": "VCU_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Mississippi State Bulldogs",
+          "medium": "Mississippi State",
+          "short": "MSST"
+        },
+        "statEntityID": "home",
+        "teamID": "MISSISSIPPI_STATE_NCAAB"
+      }
+    }
+  },
   "Q2J010WY5SycKd9OKYcQ": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-11T02:00:00.000Z",
@@ -20814,6 +23363,63 @@
       }
     }
   },
+  "QwmWTamSe5aoAVAjdzBn": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CE1141",
+          "secondary": "#CE1141",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Dayton Flyers",
+          "medium": "Dayton",
+          "short": "DAY"
+        },
+        "statEntityID": "away",
+        "teamID": "DAYTON_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0A244C",
+          "primaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Liberty Flames",
+          "medium": "Liberty",
+          "short": "LIB"
+        },
+        "statEntityID": "home",
+        "teamID": "LIBERTY_NCAAB"
+      }
+    }
+  },
   "Qy5D9W0CvG7xulVVmKWb": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-10T03:00:00.000Z",
@@ -21364,6 +23970,111 @@
         },
         "statEntityID": "home",
         "teamID": "DRAKE_NCAAB"
+      }
+    }
+  },
+  "RfbUVEbDzo51dOpp4VKa": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#431F81",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Northwestern Wildcats",
+          "medium": "NW Wildcats",
+          "short": "NW"
+        },
+        "statEntityID": "away",
+        "teamID": "NORTHWESTERN_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#000000",
+          "primaryContrast": "#FE5C00",
+          "secondary": "#FE5C00",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Oklahoma State Cowboys",
+          "medium": "Oklahoma State",
+          "short": "OKST"
+        },
+        "statEntityID": "home",
+        "teamID": "OKLAHOMA_STATE_NCAAB"
+      }
+    }
+  },
+  "RlTSJxfAoksHTQfmZGh3": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Queens Royals",
+          "medium": "Queens",
+          "short": "QUC"
+        },
+        "statEntityID": "away",
+        "teamID": "QUEENS_ROYALS_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "North Alabama",
+          "short": "UNA"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTH_ALABAMA_NCAAB"
       }
     }
   },
@@ -22855,6 +25566,59 @@
       }
     }
   },
+  "ThDbCw23ZsjHlxn5JEkr": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#EDAF09",
+          "primaryContrast": "#002144",
+          "secondary": "#002144",
+          "secondaryContrast": "#EDAF09"
+        },
+        "names": {
+          "long": "Murray State Racers",
+          "medium": "Murray St.",
+          "short": "MURR"
+        },
+        "statEntityID": "away",
+        "teamID": "MURRAY_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Indiana State Sycamores",
+          "medium": "Indiana State",
+          "short": "INST"
+        },
+        "statEntityID": "home",
+        "teamID": "INDIANA_STATE_NCAAB"
+      }
+    }
+  },
   "ThFZ0n9UFAdI9b4dC3RY": {
     "league_id": "NCAAB",
     "starts_at": "2026-12-02T00:00:00.000Z",
@@ -23165,6 +25929,53 @@
       }
     }
   },
+  "TvPoelHuNzfcJLiTj9jz": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Bellarmine Knights",
+          "medium": "Bellarmine",
+          "short": "BELL"
+        },
+        "statEntityID": "away",
+        "teamID": "BELLARMINE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Austin Peay",
+          "medium": "Austin Peay",
+          "short": "PEAY"
+        },
+        "statEntityID": "home",
+        "teamID": "AUSTIN_PEAY_NCAAB"
+      }
+    }
+  },
   "U2hPhqsfaLVZiiHPMgld": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-28T20:00:00.000Z",
@@ -23369,6 +26180,65 @@
         },
         "statEntityID": "home",
         "teamID": "MARQUETTE_NCAAB"
+      }
+    }
+  },
+  "UEIJNaRi3A2eKZ3Z3aoi": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#004488",
+          "primaryContrast": "#A2AAAD",
+          "secondary": "#A2AAAD",
+          "secondaryContrast": "#004488"
+        },
+        "names": {
+          "long": "Seton Hall",
+          "medium": "Seton Hall",
+          "short": "HALL"
+        },
+        "statEntityID": "away",
+        "teamID": "SETON_HALL_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#00205C",
+          "primaryContrast": "#C6BCB6",
+          "secondary": "#C6BCB6",
+          "secondaryContrast": "#00205C"
+        },
+        "names": {
+          "long": "Georgetown",
+          "medium": "Georgetown",
+          "short": "GTWN"
+        },
+        "statEntityID": "home",
+        "teamID": "GEORGETOWN_NCAAB"
       }
     }
   },
@@ -23634,6 +26504,65 @@
         },
         "statEntityID": "home",
         "teamID": "BOSTON_COLLEGE_NCAAB"
+      }
+    }
+  },
+  "Uctv4vGL3QKyaCrTUznV": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#004833",
+          "primaryContrast": "#EEC15A",
+          "secondary": "#EEC15A",
+          "secondaryContrast": "#004833"
+        },
+        "names": {
+          "long": "Baylor Bears",
+          "medium": "Baylor",
+          "short": "BAY"
+        },
+        "statEntityID": "away",
+        "teamID": "BAYLOR_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#302271",
+          "primaryContrast": "#BCB098",
+          "secondary": "#BCB098",
+          "secondaryContrast": "#302271"
+        },
+        "names": {
+          "long": "Washington",
+          "medium": "Washington",
+          "short": "WASH"
+        },
+        "statEntityID": "home",
+        "teamID": "WASHINGTON_NCAAB"
       }
     }
   },
@@ -24505,6 +27434,53 @@
       }
     }
   },
+  "ViWm7hHlmj6hjERSQYzv": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Delaware Fightin Blue Hens",
+          "medium": "Delaware",
+          "short": "DEL"
+        },
+        "statEntityID": "away",
+        "teamID": "DELAWARE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Bryant University",
+          "medium": "Bryant",
+          "short": "BRY"
+        },
+        "statEntityID": "home",
+        "teamID": "BRYANT_UNIVERSITY_NCAAB"
+      }
+    }
+  },
   "Vqy1Ku1RFTAd6Yd3aZQm": {
     "league_id": "NCAAB",
     "starts_at": "2026-12-10T00:00:00.000Z",
@@ -24549,6 +27525,53 @@
         },
         "statEntityID": "home",
         "teamID": "SIU_EDWARDSVILLE_NCAAB"
+      }
+    }
+  },
+  "VtGMbPsZtlYdvASTA0nu": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "North Florida",
+          "medium": "North Florida",
+          "short": "UNF"
+        },
+        "statEntityID": "away",
+        "teamID": "NORTH_FLORIDA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Texas Arlington Mavericks",
+          "medium": "Texas Arlington",
+          "short": "UTA"
+        },
+        "statEntityID": "home",
+        "teamID": "TEXAS_ARLINGTON_NCAAB"
       }
     }
   },
@@ -24985,6 +28008,53 @@
         },
         "statEntityID": "home",
         "teamID": "CREIGHTON_NCAAB"
+      }
+    }
+  },
+  "WM3lGpB4zSl2VT6O2qTm": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Alabama A&M Bulldogs",
+          "medium": "Alabama A&M",
+          "short": "AAMU"
+        },
+        "statEntityID": "away",
+        "teamID": "ALABAMA_AM_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Tennessee State Tigers",
+          "medium": "Tennessee Tigers",
+          "short": "TNST"
+        },
+        "statEntityID": "home",
+        "teamID": "TENNESSEE_STATE_NCAAB"
       }
     }
   },
@@ -25446,6 +28516,53 @@
         },
         "statEntityID": "home",
         "teamID": "SAN_FRANCISCO_NCAAB"
+      }
+    }
+  },
+  "WhGhjvzKjVUN9ja6r5aa": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Morgan State Bears",
+          "medium": "Morgan State",
+          "short": "MORG"
+        },
+        "statEntityID": "away",
+        "teamID": "MORGAN_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Longwood Lancers",
+          "medium": "Longwood",
+          "short": "LONG"
+        },
+        "statEntityID": "home",
+        "teamID": "LONGWOOD_NCAAB"
       }
     }
   },
@@ -26003,6 +29120,53 @@
       }
     }
   },
+  "XREhXGM6XbYBt3lFSrsj": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "James Madison Dukes",
+          "medium": "James Madison",
+          "short": "JMU"
+        },
+        "statEntityID": "away",
+        "teamID": "JAMES_MADISON_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Southern Mississippi Golden Eagles",
+          "medium": "Southern Mississippi",
+          "short": "USM"
+        },
+        "statEntityID": "home",
+        "teamID": "SOUTHERN_MISS_NCAAB"
+      }
+    }
+  },
   "XVheFsUMntvNiI0DUPwU": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-14T03:30:00.000Z",
@@ -26047,6 +29211,59 @@
         },
         "statEntityID": "home",
         "teamID": "CALIFORNIA_BAPTIST_NCAAB"
+      }
+    }
+  },
+  "Xb9Jnf5r966LkqArLeiH": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Kennesaw State Owls",
+          "medium": "Kennesaw St.",
+          "short": "KENN"
+        },
+        "statEntityID": "away",
+        "teamID": "KENNESAW_STATE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006747",
+          "primaryContrast": "#E2D7B7",
+          "secondary": "#E2D7B7",
+          "secondaryContrast": "#006747"
+        },
+        "names": {
+          "long": "South Florida Bulls",
+          "medium": "South Florida",
+          "short": "USF"
+        },
+        "statEntityID": "home",
+        "teamID": "SOUTH_FLORIDA_NCAAB"
       }
     }
   },
@@ -26736,6 +29953,59 @@
         },
         "statEntityID": "home",
         "teamID": "ALABAMA_NCAAB"
+      }
+    }
+  },
+  "YXOwwuqHwl8edP7eCnNY": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Army Black Knights",
+          "medium": "Army",
+          "short": "ARMY"
+        },
+        "statEntityID": "away",
+        "teamID": "ARMY_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#BE3A39",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Rutgers",
+          "medium": "Rutgers",
+          "short": "RUTG"
+        },
+        "statEntityID": "home",
+        "teamID": "RUTGERS_NCAAB"
       }
     }
   },
@@ -27940,6 +31210,53 @@
       }
     }
   },
+  "ZgvnDz5Gy0kevCaKvDyW": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Texas Southern Tigers",
+          "medium": "TX Southern",
+          "short": "TXSO"
+        },
+        "statEntityID": "away",
+        "teamID": "TEXAS_SOUTHERN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Texas State Bobcats",
+          "medium": "Texas State",
+          "short": "TXST"
+        },
+        "statEntityID": "home",
+        "teamID": "TEXAS_STATE_NCAAB"
+      }
+    }
+  },
   "Zn9aTIiYckuCnKPaiH5z": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-28T04:30:00.000Z",
@@ -27996,6 +31313,63 @@
         },
         "statEntityID": "home",
         "teamID": "SAN_DIEGO_STATE_NCAAB"
+      }
+    }
+  },
+  "ZnhvwmcdTN7RJiJs8fXR": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CF0A2C",
+          "secondary": "#CF0A2C",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "UNLV Runnin' Rebels",
+          "medium": "UNLV",
+          "short": "UNLV"
+        },
+        "statEntityID": "away",
+        "teamID": "UNLV_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#354CA1",
+          "primaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Southern Methodist Mustangs",
+          "medium": "South. Methodist",
+          "short": "SMU"
+        },
+        "statEntityID": "home",
+        "teamID": "SMU_NCAAB"
       }
     }
   },
@@ -28501,6 +31875,65 @@
       }
     }
   },
+  "abSJ5aIFw7Yz2nhIy0nX": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#000000",
+          "secondary": "#4B9CD3",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "North Carolina Tar Heels",
+          "medium": "North Carolina",
+          "short": "UNC"
+        },
+        "statEntityID": "away",
+        "teamID": "NORTH_CAROLINA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0033A0",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#0033A0"
+        },
+        "names": {
+          "long": "Kentucky Wildcats",
+          "medium": "Kentucky",
+          "short": "UK"
+        },
+        "statEntityID": "home",
+        "teamID": "KENTUCKY_NCAAB"
+      }
+    }
+  },
   "ag3HEK4heG4rL8TXReQp": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-24T23:00:00.000Z",
@@ -28816,6 +32249,65 @@
         },
         "statEntityID": "home",
         "teamID": "SOUTH_DAKOTA_COYOTES_NCAAB"
+      }
+    }
+  },
+  "bD4oOClULmJIFA2L4vy4": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#002F6C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F84C1E",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Virginia Cavaliers",
+          "medium": "Virginia",
+          "short": "UVA"
+        },
+        "statEntityID": "away",
+        "teamID": "VIRGINIA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#000E2F",
+          "secondary": "#000E2F",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Connecticut Huskies",
+          "medium": "UConn",
+          "short": "CONN"
+        },
+        "statEntityID": "home",
+        "teamID": "UCONN_NCAAB"
       }
     }
   },
@@ -29321,6 +32813,59 @@
         },
         "statEntityID": "home",
         "teamID": "NORTH_FLORIDA_NCAAB"
+      }
+    }
+  },
+  "bg4lViEWhYloCSsaGhhK": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-21T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-21T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#003876",
+          "primaryContrast": "#F0B510",
+          "secondary": "#F0B510",
+          "secondaryContrast": "#003876"
+        },
+        "names": {
+          "long": "Kent State Golden Flashes",
+          "medium": "Kent St.",
+          "short": "KENT"
+        },
+        "statEntityID": "away",
+        "teamID": "KENT_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Nebraska-Omaha Mavericks",
+          "medium": "Nebraska-Omaha",
+          "short": "NEOM"
+        },
+        "statEntityID": "home",
+        "teamID": "OMAHA_NCAAB"
       }
     }
   },
@@ -30224,6 +33769,112 @@
       }
     }
   },
+  "cbM8VPYYNNbHkRyuYWxn": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#C4012F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Wisconsin Badgers",
+          "medium": "Wisconsin",
+          "short": "WIS"
+        },
+        "statEntityID": "away",
+        "teamID": "WISCONSIN_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0C2340",
+          "primaryContrast": "#F26522",
+          "secondary": "#F26522",
+          "secondaryContrast": "#0C2340"
+        },
+        "names": {
+          "long": "Auburn Tigers",
+          "medium": "Auburn",
+          "short": "AUB"
+        },
+        "statEntityID": "home",
+        "teamID": "AUBURN_NCAAB"
+      }
+    }
+  },
+  "cdt4dBsjaX7QtQJidBPI": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "North Dakota Fighting Sioux",
+          "medium": "North Dakota",
+          "short": "UND"
+        },
+        "statEntityID": "away",
+        "teamID": "NORTH_DAKOTA_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Montana State",
+          "medium": "Montana St.",
+          "short": "MTST"
+        },
+        "statEntityID": "home",
+        "teamID": "MONTANA_STATE_NCAAB"
+      }
+    }
+  },
   "cfv3QMOC3SPHbnIPO6Ks": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-15T01:00:00.000Z",
@@ -30805,6 +34456,112 @@
       }
     }
   },
+  "d9p3Yszjn6LeRQpVxSQ6": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Holy Cross",
+          "medium": "Holy Cross",
+          "short": "HC"
+        },
+        "statEntityID": "away",
+        "teamID": "HOLY_CROSS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#53257F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "TCU Horned Frogs",
+          "medium": "TCU",
+          "short": "TCU"
+        },
+        "statEntityID": "home",
+        "teamID": "TCU_NCAAB"
+      }
+    }
+  },
+  "dARvDyqm7GMr1thZst6S": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#005710",
+          "primaryContrast": "#FFC20E",
+          "secondary": "#FFC20E",
+          "secondaryContrast": "#005710"
+        },
+        "names": {
+          "long": "Vermont Catamounts",
+          "medium": "Vermont",
+          "short": "UVM"
+        },
+        "statEntityID": "away",
+        "teamID": "VERMONT_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Robert Morris",
+          "medium": "Colonials",
+          "short": "RMU"
+        },
+        "statEntityID": "home",
+        "teamID": "ROBERT_MORRIS_NCAAB"
+      }
+    }
+  },
   "dFBSfHkZHOJSGNMyQGrh": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T23:30:00.000Z",
@@ -31235,6 +34992,59 @@
       }
     }
   },
+  "drlofUjRDfHlm9LK32XS": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Jacksonville Dolphins",
+          "medium": "Jacksonville",
+          "short": "JAC"
+        },
+        "statEntityID": "away",
+        "teamID": "JACKSONVILLE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#990000",
+          "primaryContrast": "#FFCC00",
+          "secondary": "#FFCC00",
+          "secondaryContrast": "#990000"
+        },
+        "names": {
+          "long": "USC",
+          "medium": "USC",
+          "short": "USC"
+        },
+        "statEntityID": "home",
+        "teamID": "USC_NCAAB"
+      }
+    }
+  },
   "dsskPDZaqNkg8Ofponv0": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T00:00:00.000Z",
@@ -31639,6 +35449,52 @@
       }
     }
   },
+  "e49v79kYZXnSIU40OWZ8": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Lindenwood Lions",
+          "short": "LINW"
+        },
+        "statEntityID": "away",
+        "teamID": "LINDENWOOD_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "UMKC Kangaroos",
+          "medium": "UMKC",
+          "short": "UMKC"
+        },
+        "statEntityID": "home",
+        "teamID": "UMKC_NCAAB"
+      }
+    }
+  },
   "eANyesf4h3afRBtG4KKX": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-25T00:00:00.000Z",
@@ -31972,6 +35828,59 @@
         },
         "statEntityID": "home",
         "teamID": "NORTH_CAROLINA_NCAAB"
+      }
+    }
+  },
+  "eLplUn6Ik3UAAM1voaz6": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CC1514",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "North Carolina State Wolfpack",
+          "medium": "NC State",
+          "short": "NCST"
+        },
+        "statEntityID": "away",
+        "teamID": "NC_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Ole Miss",
+          "medium": "Ole Miss",
+          "short": "MISS"
+        },
+        "statEntityID": "home",
+        "teamID": "OLE_MISS_NCAAB"
       }
     }
   },
@@ -32393,6 +36302,65 @@
       }
     }
   },
+  "etTGxgIfytGjS0GQlbz9": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FEC524",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#FEC524"
+        },
+        "names": {
+          "long": "Northern Kentucky",
+          "medium": "Northern Kentucky",
+          "short": "NKU"
+        },
+        "statEntityID": "away",
+        "teamID": "NORTHERN_KENTUCKY_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#A6162C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#A6162C"
+        },
+        "names": {
+          "long": "Harvard Crimson",
+          "medium": "Harvard",
+          "short": "HARV"
+        },
+        "statEntityID": "home",
+        "teamID": "HARVARD_NCAAB"
+      }
+    }
+  },
   "f37jPZ9ne0ZLBHH42kD4": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T23:00:00.000Z",
@@ -32791,6 +36759,53 @@
         },
         "statEntityID": "home",
         "teamID": "GEORGIA_SOUTHERN_NCAAB"
+      }
+    }
+  },
+  "fOfQtJoRxy1gZTctKrc0": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Abilene Christian Wildcats",
+          "medium": "Abilene Christian",
+          "short": "AC"
+        },
+        "statEntityID": "away",
+        "teamID": "ABILENE_CHRISTIAN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Stetson",
+          "medium": "Stetson",
+          "short": "STET"
+        },
+        "statEntityID": "home",
+        "teamID": "STETSON_NCAAB"
       }
     }
   },
@@ -33673,6 +37688,65 @@
       }
     }
   },
+  "ggCRxOUiXCqDWcE8UCMR": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#006F51",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#CEA052",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Wright State Raiders",
+          "medium": "Wright",
+          "short": "WRST"
+        },
+        "statEntityID": "away",
+        "teamID": "WRIGHT_STATE_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#AB1340",
+          "secondary": "#AB1340",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Temple",
+          "medium": "Temple",
+          "short": "TEM"
+        },
+        "statEntityID": "home",
+        "teamID": "TEMPLE_NCAAB"
+      }
+    }
+  },
   "glTDfmKEG3hZNFGYbaCL": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-12T00:00:00.000Z",
@@ -34399,6 +38473,53 @@
       }
     }
   },
+  "hubAg1AkJ6Vhu1fOKTLy": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Marshall Thundering Herd",
+          "medium": "Marshall",
+          "short": "MRSH"
+        },
+        "statEntityID": "away",
+        "teamID": "MARSHALL_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Louisiana Lafayette Ragin' Cajuns",
+          "medium": "Louisiana Lafayette",
+          "short": "ULL"
+        },
+        "statEntityID": "home",
+        "teamID": "LOUISIANA_LAFAYETTE_NCAAB"
+      }
+    }
+  },
   "hv5okO1EgJ0IHaN9YDrS": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-25T00:00:00.000Z",
@@ -34549,6 +38670,65 @@
         },
         "statEntityID": "home",
         "teamID": "VCU_NCAAB"
+      }
+    }
+  },
+  "i7AwYJZF1DuAgNcqgpc3": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#0051BA",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#E8000D",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Kansas Jayhawks",
+          "medium": "Kansas",
+          "short": "KU"
+        },
+        "statEntityID": "away",
+        "teamID": "KANSAS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#C10435",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#B0B7BC",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Ohio State Buckeyes",
+          "medium": "Ohio State",
+          "short": "OSU"
+        },
+        "statEntityID": "home",
+        "teamID": "OHIO_STATE_NCAAB"
       }
     }
   },
@@ -35997,6 +40177,53 @@
       }
     }
   },
+  "jz4vlzjlkrP0aKRNFMx4": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Maryland Eastern Shore Hawks",
+          "medium": "Maryland Eastern",
+          "short": "UMES"
+        },
+        "statEntityID": "away",
+        "teamID": "MD_EASTERN_SHORE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Hampton Pirates",
+          "medium": "Hampton",
+          "short": "HAMP"
+        },
+        "statEntityID": "home",
+        "teamID": "HAMPTON_NCAAB"
+      }
+    }
+  },
   "k3GWTdQchHmqXrnKyfuJ": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-21T00:00:00.000Z",
@@ -36041,6 +40268,65 @@
         },
         "statEntityID": "home",
         "teamID": "DREXEL_NCAAB"
+      }
+    }
+  },
+  "kDxnOaaHOJFg1gsHDFh0": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#73000A",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "South Carolina",
+          "medium": "South Carolina",
+          "short": "SCAR"
+        },
+        "statEntityID": "away",
+        "teamID": "SOUTH_CAROLINA_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CF102D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFCD23",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Maryland",
+          "medium": "Maryland",
+          "short": "MD"
+        },
+        "statEntityID": "home",
+        "teamID": "MARYLAND_NCAAB"
       }
     }
   },
@@ -36785,6 +41071,53 @@
         },
         "statEntityID": "home",
         "teamID": "NC_STATE_NCAAB"
+      }
+    }
+  },
+  "km9L5Ex6lknKKnQTYAQ9": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Tennessee Tech Golden Eagles",
+          "medium": "Tennessee Tech",
+          "short": "TNTC"
+        },
+        "statEntityID": "away",
+        "teamID": "TENNESSEE_TECH_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Citadel Bulldogs",
+          "medium": "Citadel",
+          "short": "CIT"
+        },
+        "statEntityID": "home",
+        "teamID": "CITADEL_NCAAB"
       }
     }
   },
@@ -37598,6 +41931,53 @@
       }
     }
   },
+  "lnLdxZpGvVfcDxzFnDqg": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Rice Owls",
+          "medium": "Rice",
+          "short": "RICE"
+        },
+        "statEntityID": "away",
+        "teamID": "RICE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Denver",
+          "medium": "Denver",
+          "short": "DEN"
+        },
+        "statEntityID": "home",
+        "teamID": "DENVER_NCAAB"
+      }
+    }
+  },
   "lqxuveelpaqDxkeuUS9H": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-13T00:00:00.000Z",
@@ -37754,6 +42134,59 @@
         },
         "statEntityID": "home",
         "teamID": "ST_MARYS_CA_NCAAB"
+      }
+    }
+  },
+  "mEw8i0vkfwa32ZKK5use": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "North Carolina Greensboro Spartans",
+          "medium": "UNC Greensboro",
+          "short": "UNCG"
+        },
+        "statEntityID": "away",
+        "teamID": "UNC_GREENSBORO_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#041E42",
+          "primaryContrast": "#FFC72C",
+          "secondary": "#FFC72C",
+          "secondaryContrast": "#041E42"
+        },
+        "names": {
+          "long": "East Tennessee St",
+          "medium": "East Tennessee",
+          "short": "ETSU"
+        },
+        "statEntityID": "home",
+        "teamID": "EAST_TENNESSEE_NCAAB"
       }
     }
   },
@@ -38104,6 +42537,53 @@
       }
     }
   },
+  "n0JtDl1ow3NLkmuq6CiE": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Albany Great Danes",
+          "medium": "Albany NY",
+          "short": "ALBY"
+        },
+        "statEntityID": "away",
+        "teamID": "ALBANY_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Drexel",
+          "medium": "Drexel",
+          "short": "DREX"
+        },
+        "statEntityID": "home",
+        "teamID": "DREXEL_NCAAB"
+      }
+    }
+  },
   "n3GEg31HecGqPHKulxmj": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-14T23:00:00.000Z",
@@ -38351,6 +42831,53 @@
       }
     }
   },
+  "nTrjnC7hnGWJ6n0Wp3RM": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Nicholls State Colonels",
+          "medium": "Nicholls St.",
+          "short": "NICH"
+        },
+        "statEntityID": "away",
+        "teamID": "NICHOLLS_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Incarnate Word",
+          "medium": "Incarnate Word",
+          "short": "IW"
+        },
+        "statEntityID": "home",
+        "teamID": "INCARNATE_WORD_NCAAB"
+      }
+    }
+  },
   "nXXLa5uqYQawNubaDy36": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-07T20:00:00.000Z",
@@ -38395,6 +42922,65 @@
         },
         "statEntityID": "home",
         "teamID": "LONGWOOD_NCAAB"
+      }
+    }
+  },
+  "nZDOYVIGbj4uypb8OmaB": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-21T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-21T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#0878C9",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#0878C9"
+        },
+        "names": {
+          "long": "San Diego Toreros",
+          "medium": "SD Toreros",
+          "short": "USD"
+        },
+        "statEntityID": "away",
+        "teamID": "SAN_DIEGO_TOREROS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#8E0C3A",
+          "primaryContrast": "#F3C31B",
+          "secondary": "#F3C31B",
+          "secondaryContrast": "#8E0C3A"
+        },
+        "names": {
+          "long": "Arizona State",
+          "medium": "Arizona State",
+          "short": "ASU"
+        },
+        "statEntityID": "home",
+        "teamID": "ARIZONA_STATE_NCAAB"
       }
     }
   },
@@ -38501,6 +43087,53 @@
         },
         "statEntityID": "home",
         "teamID": "HOUSTON_NCAAB"
+      }
+    }
+  },
+  "niDkUZdQn5nGfYqygoZe": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Georgia Southern",
+          "medium": "Georgia Southern",
+          "short": "GASO"
+        },
+        "statEntityID": "away",
+        "teamID": "GEORGIA_SOUTHERN_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Arkansas State Red Wolves",
+          "medium": "Arkansas St.",
+          "short": "ARST"
+        },
+        "statEntityID": "home",
+        "teamID": "ARKANSAS_STATE_NCAAB"
       }
     }
   },
@@ -39024,6 +43657,118 @@
       }
     }
   },
+  "o91Mi9wuQag4l6hfQPcy": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Eastern Michigan Eagles",
+          "medium": "Eastern Michigan",
+          "short": "EMU"
+        },
+        "statEntityID": "away",
+        "teamID": "EASTERN_MICHIGAN_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#BD2031",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Louisville Cardinals",
+          "medium": "Louisville",
+          "short": "LOU"
+        },
+        "statEntityID": "home",
+        "teamID": "LOUISVILLE_NCAAB"
+      }
+    }
+  },
+  "oAigcWqTYns6TcnVd7Lh": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CFB87C",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#CFB87C"
+        },
+        "names": {
+          "long": "Colorado",
+          "medium": "Colorado",
+          "short": "COLO"
+        },
+        "statEntityID": "away",
+        "teamID": "COLORADO_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CEB888",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#CEB888"
+        },
+        "names": {
+          "long": "Purdue Boilermakers",
+          "medium": "Purdue",
+          "short": "PUR"
+        },
+        "statEntityID": "home",
+        "teamID": "PURDUE_NCAAB"
+      }
+    }
+  },
   "oDXmpUa61IKNRtESkT5Y": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-11T02:00:00.000Z",
@@ -39121,6 +43866,53 @@
         },
         "statEntityID": "home",
         "teamID": "GARDNER_WEBB_RUNNIN_BULLDOGS_NCAAB"
+      }
+    }
+  },
+  "oMKCfMdiBiR3sH96qcOV": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Boston University Terriers",
+          "medium": "Boston Uni.",
+          "short": "BU"
+        },
+        "statEntityID": "away",
+        "teamID": "BOSTON_UNIVERSITY_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "UMass Lowell River Hawks",
+          "medium": "UMass Lowell",
+          "short": "MLR"
+        },
+        "statEntityID": "home",
+        "teamID": "UMASS_LOWELL_NCAAB"
       }
     }
   },
@@ -39395,6 +44187,59 @@
       }
     }
   },
+  "oS99gBl1uSqSbC2o6XWf": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Sam Houston State Bearkats",
+          "medium": "Sam Houston St.",
+          "short": "SHSU"
+        },
+        "statEntityID": "away",
+        "teamID": "SAM_HOUSTON_ST_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CC0000",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CC0000"
+        },
+        "names": {
+          "long": "Utah Utes",
+          "medium": "Utah Utes",
+          "short": "UTAH"
+        },
+        "statEntityID": "home",
+        "teamID": "UTAH_NCAAB"
+      }
+    }
+  },
   "oSErVbaG8NcTFQmeObIZ": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-29T23:00:00.000Z",
@@ -39654,6 +44499,53 @@
       }
     }
   },
+  "obu9vOh5OFMJKBSLaG8Y": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Utah Tech Trailblazers",
+          "medium": "Utah Tech",
+          "short": "UTT"
+        },
+        "statEntityID": "away",
+        "teamID": "UTAH_TECH_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Cal State Fullerton Titans",
+          "medium": "CS Fullerton",
+          "short": "CSF"
+        },
+        "statEntityID": "home",
+        "teamID": "CAL_STATE_FULLERTON_TITANS_NCAAB"
+      }
+    }
+  },
   "oduKG3jAvLoy0IUK2T96": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-13T00:00:00.000Z",
@@ -39704,6 +44596,59 @@
         },
         "statEntityID": "home",
         "teamID": "BOWLING_GREEN_NCAAB"
+      }
+    }
+  },
+  "oiMI6NEvNrOm9l1RdTm1": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#A9A9A9",
+          "primaryContrast": "#000000",
+          "secondary": "#005BBB",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Buffalo Bulls",
+          "medium": "Buffalo",
+          "short": "BUFF"
+        },
+        "statEntityID": "away",
+        "teamID": "BUFFALO_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Ohio",
+          "medium": "Ohio",
+          "short": "OHIO"
+        },
+        "statEntityID": "home",
+        "teamID": "OHIO_NCAAB"
       }
     }
   },
@@ -41189,6 +46134,59 @@
       }
     }
   },
+  "qQlZ5tUckRcKFLZqgw0j": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Stephen F Austin Lumberjacks",
+          "medium": "SFA Lumberjacks",
+          "short": "SFA"
+        },
+        "statEntityID": "away",
+        "teamID": "STEPHEN_F_AUSTIN_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#F05023",
+          "primaryContrast": "#00246B",
+          "secondary": "#00246B",
+          "secondaryContrast": "#F05023"
+        },
+        "names": {
+          "long": "Texas Rio Grande Valley Vaqueros",
+          "medium": "UTRGV",
+          "short": "GVA"
+        },
+        "statEntityID": "home",
+        "teamID": "TEXAS_RIO_GRANDE_VALLEY_NCAAB"
+      }
+    }
+  },
   "qY8HrgDwYtNT4BM4T0Mx": {
     "league_id": "NCAAB",
     "starts_at": "2026-12-11T00:00:00.000Z",
@@ -41921,6 +46919,53 @@
       }
     }
   },
+  "radDokmmzq1yRPiCCatn": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Tarleton State Texans",
+          "medium": "Tarleton St.",
+          "short": "TARL"
+        },
+        "statEntityID": "away",
+        "teamID": "TARLETON_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Florida Gulf Coast Eagles",
+          "medium": "FGCU",
+          "short": "FGCU"
+        },
+        "statEntityID": "home",
+        "teamID": "FLORIDA_GULF_COAST_NCAAB"
+      }
+    }
+  },
   "rcMlK8rrL5VHX8Q4sMDn": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-05T03:00:00.000Z",
@@ -42136,6 +47181,53 @@
         },
         "statEntityID": "home",
         "teamID": "RHODE_ISLAND_NCAAB"
+      }
+    }
+  },
+  "rqLKAROnx1XROiPQiXeJ": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Coppin State Eagles",
+          "medium": "Coppin St.",
+          "short": "COPP"
+        },
+        "statEntityID": "away",
+        "teamID": "COPPIN_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Saint Josephs Hawks",
+          "medium": "St. Joseph's",
+          "short": "JOES"
+        },
+        "statEntityID": "home",
+        "teamID": "SAINT_JOSEPHS_NCAAB"
       }
     }
   },
@@ -42454,6 +47546,53 @@
         },
         "statEntityID": "home",
         "teamID": "SEATTLE_NCAAB"
+      }
+    }
+  },
+  "s4mzNWHqnw0XjNVoIMTm": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Appalachian State Mountaineers",
+          "medium": "Appalachian State",
+          "short": "APP"
+        },
+        "statEntityID": "away",
+        "teamID": "APPALACHIAN_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Louisiana Tech Bulldogs",
+          "medium": "Louisiana Tech",
+          "short": "LT"
+        },
+        "statEntityID": "home",
+        "teamID": "LOUISIANA_TECH_NCAAB"
       }
     }
   },
@@ -43057,6 +48196,59 @@
       }
     }
   },
+  "shkPe6XLUjwYAhUA6dP7": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T01:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#0F2439",
+          "primaryContrast": "#9D968D",
+          "secondary": "#9D968D",
+          "secondaryContrast": "#0F2439"
+        },
+        "names": {
+          "long": "Utah State Aggies",
+          "medium": "Utah State",
+          "short": "USU"
+        },
+        "statEntityID": "away",
+        "teamID": "UTAH_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Tulsa Golden Hurricane",
+          "medium": "Tulsa",
+          "short": "TLSA"
+        },
+        "statEntityID": "home",
+        "teamID": "TULSA_NCAAB"
+      }
+    }
+  },
   "silZ3ruauSdt04MmJvCx": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-25T02:00:00.000Z",
@@ -43107,6 +48299,59 @@
         },
         "statEntityID": "home",
         "teamID": "FLORIDA_STATE_NCAAB"
+      }
+    }
+  },
+  "slfq0mFPSeF9CK5BeQ5c": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#00543C",
+          "secondary": "#00543C",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "San Francisco",
+          "medium": "San Francisco",
+          "short": "SF"
+        },
+        "statEntityID": "away",
+        "teamID": "SAN_FRANCISCO_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "George Washington Revolutionaries",
+          "medium": "G. Washington",
+          "short": "GW"
+        },
+        "statEntityID": "home",
+        "teamID": "GEORGE_WASHINGTON_NCAAB"
       }
     }
   },
@@ -43895,6 +49140,65 @@
       }
     }
   },
+  "tfDJRrafK8aBSuFyB9bV": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#DD002F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#DD002F"
+        },
+        "names": {
+          "long": "Arkansas Razorbacks",
+          "medium": "Arkansas",
+          "short": "ARK"
+        },
+        "statEntityID": "away",
+        "teamID": "ARKANSAS_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#002147",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#C10230",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Arizona Wildcats",
+          "medium": "Arizona",
+          "short": "ARIZ"
+        },
+        "statEntityID": "home",
+        "teamID": "ARIZONA_NCAAB"
+      }
+    }
+  },
   "tjARIzr64p26igHg9sU6": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-06T00:00:00.000Z",
@@ -44204,6 +49508,65 @@
         },
         "statEntityID": "home",
         "teamID": "AIR_FORCE_NCAAB"
+      }
+    }
+  },
+  "uREnld3txVawExOz4yjj": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#C1A77A",
+          "primaryContrast": "#31376F",
+          "secondary": "#31376F",
+          "secondaryContrast": "#C1A77A"
+        },
+        "names": {
+          "long": "Brigham Young Cougars",
+          "medium": "BYU",
+          "short": "BYU"
+        },
+        "statEntityID": "away",
+        "teamID": "BRIGHAM_YOUNG_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#C41230",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "San Diego State",
+          "medium": "San Diego St",
+          "short": "SDSU"
+        },
+        "statEntityID": "home",
+        "teamID": "SAN_DIEGO_STATE_NCAAB"
       }
     }
   },
@@ -45076,6 +50439,65 @@
       }
     }
   },
+  "vM71Q4wfGnxVJFJd3QaM": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#74B4E6",
+          "primaryContrast": "#002147",
+          "secondary": "#002147",
+          "secondaryContrast": "#74B4E6"
+        },
+        "names": {
+          "long": "Rhode Island",
+          "medium": "Rhode Island",
+          "short": "URI"
+        },
+        "statEntityID": "away",
+        "teamID": "RHODE_ISLAND_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#D41B2C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Northeastern",
+          "medium": "Northeastern",
+          "short": "NE"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTHEASTERN_NCAAB"
+      }
+    }
+  },
   "vNSv72ZABjIziqhsXieO": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-28T01:00:00.000Z",
@@ -45559,6 +50981,53 @@
       }
     }
   },
+  "w5LcPJ06S2iNIHkv61r8": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Eastern Illinois Panthers",
+          "medium": "Eastern Illinois",
+          "short": "EIU"
+        },
+        "statEntityID": "away",
+        "teamID": "EASTERN_ILLINOIS_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Northern Illinois Huskies",
+          "medium": "Northern Illinois",
+          "short": "NIU"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTHERN_ILLINOIS_NCAAB"
+      }
+    }
+  },
   "w5XlRk7j1stvROj04SMR": {
     "league_id": "NCAAB",
     "starts_at": "2026-11-14T18:00:00.000Z",
@@ -45864,6 +51333,53 @@
         },
         "statEntityID": "home",
         "teamID": "BOISE_STATE_NCAAB"
+      }
+    }
+  },
+  "wLjBMkBUpK7niNfxMptj": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "McNeese State Cowboys",
+          "medium": "McNeese St.",
+          "short": "MCNS"
+        },
+        "statEntityID": "away",
+        "teamID": "MCNEESE_STATE_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Northwestern St.",
+          "medium": "Northwestern St.",
+          "short": "NWST"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTHWESTERN_STATE_NCAAB"
       }
     }
   },
@@ -46488,6 +52004,106 @@
         },
         "statEntityID": "home",
         "teamID": "PEPPERDINE_NCAAB"
+      }
+    }
+  },
+  "xUhCYLrAZuZpkp1LvPgo": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#886E4C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#886E4C"
+        },
+        "names": {
+          "long": "Wofford Terriers",
+          "medium": "Wofford",
+          "short": "WOF"
+        },
+        "statEntityID": "away",
+        "teamID": "WOFFORD_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Samford Bulldogs",
+          "medium": "Samford",
+          "short": "SAM"
+        },
+        "statEntityID": "home",
+        "teamID": "SAMFORD_NCAAB"
+      }
+    }
+  },
+  "xXX6jktRVL9VikrTO27m": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-20T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Sacred Heart Pioneers",
+          "medium": "Sacred Heart",
+          "short": "SHU"
+        },
+        "statEntityID": "away",
+        "teamID": "SACRED_HEART_NCAAB"
+      },
+      "home": {
+        "names": {
+          "long": "Dartmouth Big Green",
+          "medium": "Dartmouth",
+          "short": "DART"
+        },
+        "statEntityID": "home",
+        "teamID": "DARTMOUTH_NCAAB"
       }
     }
   },
@@ -47259,6 +52875,65 @@
         },
         "statEntityID": "home",
         "teamID": "OLD_DOMINION_NCAAB"
+      }
+    }
+  },
+  "yCC0v12HsHDpNtlLHe4F": {
+    "league_id": "NCAAB",
+    "starts_at": "2026-12-19T23:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T23:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#21304E",
+          "primaryContrast": "#9EA2A2",
+          "secondary": "#9EA2A2",
+          "secondaryContrast": "#21304E"
+        },
+        "names": {
+          "long": "Xavier",
+          "medium": "Xavier",
+          "short": "XAV"
+        },
+        "statEntityID": "away",
+        "teamID": "XAVIER_NCAAB"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FDBB30",
+          "primaryContrast": "#003366",
+          "secondary": "#003366",
+          "secondaryContrast": "#FDBB30"
+        },
+        "names": {
+          "long": "Marquette",
+          "medium": "Marquette",
+          "short": "MARQ"
+        },
+        "statEntityID": "home",
+        "teamID": "MARQUETTE_NCAAB"
       }
     }
   },

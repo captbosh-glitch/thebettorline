@@ -481,6 +481,28 @@
       }
     }
   },
+  "1NWZHWsbK7c1qrn74OOo": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 226.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -13.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "1yE1F9Nbx8lPfn64bUU3": {
     "ml": {
       "close": {
@@ -1050,6 +1072,28 @@
         "timestamp": "2026-11-04T18:43:07Z",
         "value": 5.5
       }
+    }
+  },
+  "5eWhW127LdjY1jTxvCXX": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 214.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 2.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
     }
   },
   "5pWgGpK0VzJgbvMgss8C": {
@@ -2144,6 +2188,148 @@
       }
     }
   },
+  "ALRAglrIR83NSXSGfZLu": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.3812709030100334
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 0.3812709030100334
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.3812709030100334
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 9,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.3812709030100334
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 213.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 213.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 213.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 213.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 4.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 4.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 4.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 8,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 4.5
+      }
+    }
+  },
+  "AjtPpuA7E8M05je3VUgV": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6233894945490586
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 0.6233894945490586
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6233894945490586
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 9,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6233894945490586
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 216.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 216.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 216.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 216.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -4.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": -4.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -4.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 8,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -4.5
+      }
+    }
+  },
   "An1DtJ4GU8UfEmuNi55p": {
     "ml": {
       "close": {
@@ -2448,6 +2634,28 @@
       }
     }
   },
+  "BXmGXYzrT1MnEd5U4Dp7": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 226.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -0.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "Bg6RuZ8UpFQM7KZlbc26": {
     "ml": {
       "close": {
@@ -2620,6 +2828,26 @@
         "timestamp": "2026-11-03T23:40:07Z",
         "value": 11.5
       }
+    }
+  },
+  "CfWB6RhcPffxzTSK7G7a": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
     }
   },
   "D39jbhh5HLwHMGBL3KfA": {
@@ -2974,7 +3202,69 @@
       "opener": null
     }
   },
+  "FBleojrudcEiTo1Sd59m": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "FITnSJg547fW6eqiP9Jt": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 227.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 2.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "FM2jeJCmEuFz6uNZZGCW": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "FlhFqNUJJjOyG2uvB0dg": {
     "ml": {
       "close": null,
       "consensus_history": [],
@@ -3560,6 +3850,28 @@
       "opener": null
     }
   },
+  "H1D4eDt9m1i5VcJDd7fj": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 223.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "HVFBS1tAJQq9a4QdTQQ9": {
     "ml": {
       "close": {
@@ -3974,6 +4286,28 @@
       }
     }
   },
+  "IvxaRnwu2FlCmiOlgJgB": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 234.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -3.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "J26hpRLR0sW2XQvjGaxO": {
     "ml": {
       "close": {
@@ -4369,6 +4703,26 @@
       }
     }
   },
+  "MVWGdiJljJtnChdsMcxQ": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "MkeoQuI6mutTqPUONP8O": {
     "ml": {
       "close": {
@@ -4455,6 +4809,28 @@
     },
     "sp": {
       "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "N8mxVlJBsVcbIjjwCXFK": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 224.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 7.5
+      },
       "consensus_history": [],
       "current": null,
       "opener": null
@@ -4776,6 +5152,28 @@
       }
     }
   },
+  "PZXszR5MqEf9mlOMKfZR": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 221.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 9.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "PyCBi9pamikbgikY3RTI": {
     "ml": {
       "close": {
@@ -4989,6 +5387,26 @@
       }
     }
   },
+  "QxPfYRMFNJGpzB3Xi9bG": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "RI94CiYdJuFOefB25PwX": {
     "ml": {
       "close": {
@@ -5141,6 +5559,26 @@
         "timestamp": "2026-11-29T18:54:22Z",
         "value": -2.5
       }
+    }
+  },
+  "T31zObgXOtRaCAaiaIiq": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
     }
   },
   "TI1m4C9SiNRwD7Ho7yJc": {
@@ -5522,6 +5960,26 @@
     }
   },
   "VWHBb6jRy0y6u48KlHKU": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "VdCghNoLBvypnXUvTstM": {
     "ml": {
       "close": null,
       "consensus_history": [],
@@ -5970,6 +6428,26 @@
       }
     }
   },
+  "Ykl5vP45u7cHmIw5Gjkz": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "YxYG5xC24ZSnH4EuBVxh": {
     "ml": {
       "close": null,
@@ -6400,6 +6878,28 @@
       }
     }
   },
+  "cnz8wbg0jiNXUqR7b4gi": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 232.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -8.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "cyryOmeXfq9UGiG2DjCm": {
     "ml": {
       "close": {
@@ -6768,6 +7268,77 @@
       "opener": null
     }
   },
+  "fXvwc4a9VHLkUzty7tiE": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6464178066311151
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 0.6464178066311151
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6464178066311151
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 9,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6464178066311151
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 232.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 232.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 232.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 232.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": -5.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 8,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      }
+    }
+  },
   "fvN7N3plTDfAFXMo43Bl": {
     "ml": {
       "close": {
@@ -7050,6 +7621,26 @@
         "timestamp": "2026-11-20T18:49:57Z",
         "value": -2.5
       }
+    }
+  },
+  "haRsiwBRztOfoadGpcRE": {
+    "ml": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "ou": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
     }
   },
   "hpPCysgWMN6znVSytZbF": {
@@ -7972,6 +8563,28 @@
       }
     }
   },
+  "mLbgEaRuJODe6zP0Wf14": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 231.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -10.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "mQKMT2SpINxADaG0ykeC": {
     "ml": {
       "close": {
@@ -8470,6 +9083,77 @@
       "opener": null
     }
   },
+  "pJwa7Gyvk6a86zKIe2lj": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6550089829929349
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 0.6550089829929349
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6550089829929349
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 9,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 0.6550089829929349
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 228.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": 228.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 228.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 228.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-19T13:40:18Z",
+          "value": -5.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 8,
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -5.5
+      }
+    }
+  },
   "pQKPBuYJINPiRbTMEYCq": {
     "ml": {
       "close": null,
@@ -8485,6 +9169,28 @@
     },
     "sp": {
       "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "q17SQrOnXHsxXqu3B7AG": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 224.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": -13.0
+      },
       "consensus_history": [],
       "current": null,
       "opener": null
@@ -9942,6 +10648,28 @@
       "opener": null
     }
   },
+  "xxhG55pswZxtgl2MisjP": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 223.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 5.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "y5NnRaq6vz71DINYfrM3": {
     "ml": {
       "close": {
@@ -10368,6 +11096,28 @@
     },
     "sp": {
       "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "zfvg6tiaa61uhGdwJ9hC": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 211.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-19T13:40:18Z",
+        "value": 3.0
+      },
       "consensus_history": [],
       "current": null,
       "opener": null

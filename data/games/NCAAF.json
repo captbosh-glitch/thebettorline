@@ -1,4 +1,63 @@
 {
+  "01Nay630OxRs3M4epewk": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-19T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#243976",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FA4616",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Boise State",
+          "medium": "Boise St",
+          "short": "BOIS"
+        },
+        "statEntityID": "away",
+        "teamID": "BOISE_STATE_NCAAF"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CC5400",
+          "secondary": "#CC5400",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Texas",
+          "medium": "Texas",
+          "short": "TEX"
+        },
+        "statEntityID": "home",
+        "teamID": "TEXAS_NCAAF"
+      }
+    }
+  },
   "06hHSX7qY6BpCCq7pi0q": {
     "league_id": "NCAAF",
     "starts_at": "2026-10-17T23:00:00.000Z",
@@ -9353,6 +9412,53 @@
       }
     }
   },
+  "GEarbspN5doKprFXVtS2": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-20T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Stephen F. Austin",
+          "medium": "Stephen F. Austin",
+          "short": "SFA"
+        },
+        "statEntityID": "away",
+        "teamID": "STEPHEN_F_AUSTIN_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Montana State",
+          "medium": "Montana State",
+          "short": "MOS"
+        },
+        "statEntityID": "home",
+        "teamID": "MONTANA_STATE_NCAAF"
+      }
+    }
+  },
   "GIzixN8rnk4SQHqW6YzT": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-14T22:00:00.000Z",
@@ -15141,6 +15247,53 @@
         },
         "statEntityID": "home",
         "teamID": "BYU_NCAAF"
+      }
+    }
+  },
+  "PvXyztZkLmTUamb0SqR0": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-19T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "South Dakota",
+          "medium": "South Dakota",
+          "short": "SDAK"
+        },
+        "statEntityID": "away",
+        "teamID": "SOUTH_DAKOTA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "South Dakota State",
+          "medium": "South Dakota State",
+          "short": "SDKS"
+        },
+        "statEntityID": "home",
+        "teamID": "SOUTH_DAKOTA_STATE_NCAAF"
       }
     }
   },
@@ -27175,6 +27328,53 @@
       }
     }
   },
+  "j8en5HywQSSNfC9RUBXL": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-19T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-19T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Iowa",
+          "medium": "Iowa",
+          "short": "IOWA"
+        },
+        "statEntityID": "away",
+        "teamID": "IOWA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Tennessee",
+          "medium": "Tennessee",
+          "short": "TENN"
+        },
+        "statEntityID": "home",
+        "teamID": "TENNESSEE_NCAAF"
+      }
+    }
+  },
   "jK8KZkTXctGfrVjubg3s": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-07T18:00:00.000Z",
@@ -30111,6 +30311,53 @@
         },
         "statEntityID": "away",
         "teamID": "VIRGINIA_TECH_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Miami",
+          "medium": "Miami Hurricanes",
+          "short": "MIA"
+        },
+        "statEntityID": "home",
+        "teamID": "MIAMI_NCAAF"
+      }
+    }
+  },
+  "nsrrbMMHvd1mUc9pye96": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-20T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-20T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Texas Tech",
+          "medium": "Texas Tech",
+          "short": "TTU"
+        },
+        "statEntityID": "away",
+        "teamID": "TEXAS_TECH_NCAAF"
       },
       "home": {
         "names": {
