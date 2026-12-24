@@ -416,6 +416,67 @@
       }
     }
   },
+  "5eWeJxohblmKFYHoNMcl": {
+    "league_id": "NFL",
+    "starts_at": "2026-12-25T01:15:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-25T01:15:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#01123E",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#B01C36",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Houston",
+          "long": "Houston Texans",
+          "medium": "Texans",
+          "short": "HOU"
+        },
+        "statEntityID": "away",
+        "teamID": "HOUSTON_TEXANS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#013D3D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#013D3D"
+        },
+        "names": {
+          "location": "Philadelphia",
+          "long": "Philadelphia Eagles",
+          "medium": "Eagles",
+          "short": "PHI"
+        },
+        "statEntityID": "home",
+        "teamID": "PHILADELPHIA_EAGLES_NFL"
+      }
+    }
+  },
   "5n6H9sqXEtfkdeYAH8fP": {
     "league_id": "NFL",
     "starts_at": "2026-12-19T22:00:00.000Z",
@@ -4137,6 +4198,67 @@
       }
     }
   },
+  "va4Hsydebkct3gXJMFoo": {
+    "league_id": "NFL",
+    "starts_at": "2026-12-26T01:15:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-26T01:15:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#012C61",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#474F57",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Los Angeles",
+          "long": "Los Angeles Rams",
+          "medium": "Rams",
+          "short": "LA"
+        },
+        "statEntityID": "away",
+        "teamID": "LOS_ANGELES_RAMS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#69BE28",
+          "primaryContrast": "#002244",
+          "secondary": "#002244",
+          "secondaryContrast": "#69BE28"
+        },
+        "names": {
+          "location": "Seattle",
+          "long": "Seattle Seahawks",
+          "medium": "Seahawks",
+          "short": "SEA"
+        },
+        "statEntityID": "home",
+        "teamID": "SEATTLE_SEAHAWKS_NFL"
+      }
+    }
+  },
   "vvCQ7igvYimSgG6Sf9MN": {
     "league_id": "NFL",
     "starts_at": "2026-12-20T21:05:00.000Z",
@@ -4253,6 +4375,128 @@
         },
         "statEntityID": "home",
         "teamID": "PITTSBURGH_STEELERS_NFL"
+      }
+    }
+  },
+  "yt0tb1w2gx3NhXEfys0a": {
+    "league_id": "NFL",
+    "starts_at": "2026-12-25T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-25T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#004684",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#004684"
+        },
+        "names": {
+          "location": "Buffalo",
+          "long": "Buffalo Bills",
+          "medium": "Bills",
+          "short": "BUF"
+        },
+        "statEntityID": "away",
+        "teamID": "BUFFALO_BILLS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#002859",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#DB6127",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Denver",
+          "long": "Denver Broncos",
+          "medium": "Broncos",
+          "short": "DEN"
+        },
+        "statEntityID": "home",
+        "teamID": "DENVER_BRONCOS_NFL"
+      }
+    }
+  },
+  "zrosjDloVtsAucYL6ZgJ": {
+    "league_id": "NFL",
+    "starts_at": "2026-12-25T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-25T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#203731",
+          "primaryContrast": "#FFB612",
+          "secondary": "#FFB612",
+          "secondaryContrast": "#203731"
+        },
+        "names": {
+          "location": "Green Bay",
+          "long": "Green Bay Packers",
+          "medium": "Packers",
+          "short": "GB"
+        },
+        "statEntityID": "away",
+        "teamID": "GREEN_BAY_PACKERS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#0B162A",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#C83803",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Chicago",
+          "long": "Chicago Bears",
+          "medium": "Bears",
+          "short": "CHI"
+        },
+        "statEntityID": "home",
+        "teamID": "CHICAGO_BEARS_NFL"
       }
     }
   }

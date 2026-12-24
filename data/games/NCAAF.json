@@ -2201,6 +2201,53 @@
       }
     }
   },
+  "4bNsd57biPeGwekjXNPB": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-24T19:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-24T19:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Wyoming",
+          "medium": "Wyoming",
+          "short": "WYO"
+        },
+        "statEntityID": "away",
+        "teamID": "WYOMING_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Tulane",
+          "medium": "Tulane",
+          "short": "TULN"
+        },
+        "statEntityID": "home",
+        "teamID": "TULANE_NCAAF"
+      }
+    }
+  },
   "4l7C1fFjzRc5TkCy8aDt": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-21T17:00:00.000Z",
@@ -7684,6 +7731,53 @@
         },
         "statEntityID": "home",
         "teamID": "TENNESSEE_NCAAF"
+      }
+    }
+  },
+  "D72muzfHdCs3Pi2COSl7": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-25T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-25T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "San Diego State",
+          "medium": "San Diego St.",
+          "short": "SDSU"
+        },
+        "statEntityID": "away",
+        "teamID": "SAN_DIEGO_STATE_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "UNLV",
+          "medium": "UNLV",
+          "short": "UNLV"
+        },
+        "statEntityID": "home",
+        "teamID": "UNLV_NCAAF"
       }
     }
   },

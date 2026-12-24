@@ -3029,6 +3029,77 @@
       }
     }
   },
+  "4bNsd57biPeGwekjXNPB": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.4956702459300312
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": 0.4956702459300312
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.4956702459300312
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.4956702459300312
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 45.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": 45.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 45.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 6,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 45.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 1.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": 1.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 1.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 1.5
+      }
+    }
+  },
   "4l7C1fFjzRc5TkCy8aDt": {
     "ml": {
       "close": {
@@ -10118,6 +10189,77 @@
         "books_count": 7,
         "timestamp": "2026-11-07T14:11:33Z",
         "value": -6.0
+      }
+    }
+  },
+  "D72muzfHdCs3Pi2COSl7": {
+    "ml": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.5970807358978257
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": 0.5970807358978257
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.5970807358978257
+      },
+      "movement_vs_opener_pp": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 0.5970807358978257
+      }
+    },
+    "ou": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 50.5
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": 50.5
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 50.5
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 6,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 50.5
+      }
+    },
+    "sp": {
+      "close": {
+        "source": "last_pulled",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": -3.0
+      },
+      "consensus_history": [
+        {
+          "timestamp": "2026-12-24T14:14:59Z",
+          "value": -3.0
+        }
+      ],
+      "current": {
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": -3.0
+      },
+      "movement_vs_opener_pts": 0.0,
+      "opener": {
+        "books_count": 7,
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": -3.0
       }
     }
   },
@@ -17841,6 +17983,28 @@
     },
     "sp": {
       "close": null,
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
+  "Ni0eoqLzt5YwEIXqqTTH": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 49.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 6.5
+      },
       "consensus_history": [],
       "current": null,
       "opener": null
@@ -36864,6 +37028,28 @@
       "opener": null
     }
   },
+  "kWa1NFzmJHbPW6ZHWdBc": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 53.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": -10.5
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "kWi6C2lcs0ATeuQjmg9O": {
     "ml": {
       "close": {
@@ -42205,6 +42391,28 @@
       }
     }
   },
+  "qslWi2hrQSyP8fkJdr0v": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 46.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 1.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    }
+  },
   "r43JQqpVjhq82mtIZMnM": {
     "ml": {
       "close": {
@@ -47309,6 +47517,28 @@
         "value": -13.75
       },
       "movement_vs_opener_pts": null,
+      "opener": null
+    }
+  },
+  "xF0jzxbRbn9H7KC9kNzp": {
+    "ou": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": 66.0
+      },
+      "consensus_history": [],
+      "current": null,
+      "opener": null
+    },
+    "sp": {
+      "close": {
+        "source": "api_closing",
+        "timestamp": "2026-12-24T14:14:59Z",
+        "value": -0.5
+      },
+      "consensus_history": [],
+      "current": null,
       "opener": null
     }
   },

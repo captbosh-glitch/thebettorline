@@ -1373,5 +1373,61 @@
     "pull_time_label": "09:00",
     "trigger": "schedule",
     "ts": "2026-12-19T13:40:18Z"
+  },
+  {
+    "api_calls_used": 10,
+    "errors": [],
+    "is_morning": true,
+    "leagues": [
+      {
+        "games_found": 4,
+        "grading": {
+          "graded": 0,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NFL",
+        "snapshot_rows": 96
+      },
+      {
+        "games_found": 2,
+        "grading": {
+          "graded": 4,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NCAAF",
+        "snapshot_rows": 40
+      },
+      {
+        "games_found": 4,
+        "grading": {
+          "graded": 16,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NBA",
+        "snapshot_rows": 96
+      },
+      {
+        "games_found": 0,
+        "league_id": "NCAAB",
+        "snapshot_rows": 0
+      },
+      {
+        "games_found": 0,
+        "league_id": "NHL",
+        "snapshot_rows": 0
+      },
+      {
+        "games_found": 0,
+        "league_id": "MLB",
+        "snapshot_rows": 0
+      }
+    ],
+    "note": null,
+    "pull_time_label": "09:00",
+    "trigger": "schedule",
+    "ts": "2026-12-24T14:14:59Z"
   }
 ]
