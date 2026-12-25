@@ -1213,6 +1213,53 @@
       }
     }
   },
+  "26vioAg08SCp2L4nCQTt": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-26T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-26T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Virginia",
+          "medium": "Virginia",
+          "short": "UVA"
+        },
+        "statEntityID": "away",
+        "teamID": "VIRGINIA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Northwestern",
+          "medium": "Northwestern",
+          "short": "NW"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTHWESTERN_NCAAF"
+      }
+    }
+  },
   "2ENgRwTjaXj52pZ0QTTb": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-07T20:00:00.000Z",
@@ -2245,6 +2292,53 @@
         },
         "statEntityID": "home",
         "teamID": "TULANE_NCAAF"
+      }
+    }
+  },
+  "4gQmbwMe2P1wVdh7hLwM": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-26T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-26T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Illinois",
+          "medium": "Illinois",
+          "short": "ILL"
+        },
+        "statEntityID": "away",
+        "teamID": "ILLINOIS_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "North Carolina",
+          "medium": "North Carolina",
+          "short": "UNC"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTH_CAROLINA_NCAAF"
       }
     }
   },
@@ -6857,6 +6951,53 @@
       }
     }
   },
+  "C9qzqsrbpRPQKV4p58k2": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-26T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-26T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "James Madison",
+          "medium": "James Madison",
+          "short": "JM"
+        },
+        "statEntityID": "away",
+        "teamID": "JAMES_MADISON_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Pittsburgh",
+          "medium": "Pittsburgh",
+          "short": "PITT"
+        },
+        "statEntityID": "home",
+        "teamID": "PITTSBURGH_NCAAF"
+      }
+    }
+  },
   "CAeNJ1BVeFgoovern3e5": {
     "league_id": "NCAAF",
     "starts_at": "2026-10-10T19:30:00.000Z",
@@ -11207,6 +11348,53 @@
         },
         "statEntityID": "home",
         "teamID": "VIRGINIA_TECH_NCAAF"
+      }
+    }
+  },
+  "IOpqlvkHA6YdTWViOrf6": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-27T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-27T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Minnesota",
+          "medium": "Minnesota",
+          "short": "MINN"
+        },
+        "statEntityID": "away",
+        "teamID": "MINNESOTA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "UCF",
+          "medium": "UCF",
+          "short": "UCF"
+        },
+        "statEntityID": "home",
+        "teamID": "UCF_NCAAF"
       }
     }
   },
@@ -26152,6 +26340,53 @@
         },
         "statEntityID": "home",
         "teamID": "GEORGIA_STATE_NCAAF"
+      }
+    }
+  },
+  "hDzQIvIkN48uYg8jg8iZ": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-26T22:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-26T22:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Marshall",
+          "medium": "Marshall",
+          "short": "MRSH"
+        },
+        "statEntityID": "away",
+        "teamID": "MARSHALL_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Central Michigan",
+          "medium": "Central Michigan",
+          "short": "CMU"
+        },
+        "statEntityID": "home",
+        "teamID": "CENTRAL_MICHIGAN_NCAAF"
       }
     }
   },
