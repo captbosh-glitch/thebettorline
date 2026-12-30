@@ -1111,6 +1111,53 @@
       }
     }
   },
+  "1w0v2mq8IFxXCz7Qe830": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-31T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-31T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Florida",
+          "medium": "Florida",
+          "short": "FLA"
+        },
+        "statEntityID": "away",
+        "teamID": "FLORIDA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Nebraska",
+          "medium": "Nebraska",
+          "short": "NEB"
+        },
+        "statEntityID": "home",
+        "teamID": "NEBRASKA_NCAAF"
+      }
+    }
+  },
   "1yf9lM0l9sYJezSyC6XJ": {
     "league_id": "NCAAF",
     "starts_at": "2026-10-03T16:00:00.000Z",
@@ -5024,6 +5071,53 @@
         },
         "statEntityID": "home",
         "teamID": "HOLY_CROSS_NCAAF"
+      }
+    }
+  },
+  "8GGFm7JnAefrQZsN9LHT": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-31T20:45:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-31T20:45:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "USC",
+          "medium": "USC",
+          "short": "USC"
+        },
+        "statEntityID": "away",
+        "teamID": "USC_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Ole Miss",
+          "medium": "Ole Miss",
+          "short": "MISS"
+        },
+        "statEntityID": "home",
+        "teamID": "OLE_MISS_NCAAF"
       }
     }
   },
@@ -21029,6 +21123,59 @@
       }
     }
   },
+  "Y5RiC6SXRTzLSalK6AHl": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-01T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Baylor",
+          "medium": "Baylor",
+          "short": "BAY"
+        },
+        "statEntityID": "away",
+        "teamID": "BAYLOR_NCAAF"
+      },
+      "home": {
+        "colors": {
+          "primary": "#F1B82D",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#F1B82D"
+        },
+        "names": {
+          "long": "Missouri",
+          "medium": "Missouri",
+          "short": "MIZ"
+        },
+        "statEntityID": "home",
+        "teamID": "MISSOURI_NCAAF"
+      }
+    }
+  },
   "YLML7CHKxxV9SePbcftv": {
     "league_id": "NCAAF",
     "starts_at": "2026-10-17T19:00:00.000Z",
@@ -24687,6 +24834,53 @@
         },
         "statEntityID": "home",
         "teamID": "ALCORN_STATE_NCAAF"
+      }
+    }
+  },
+  "ey1cJRe4pIjx1J5ClxIe": {
+    "league_id": "NCAAF",
+    "starts_at": "2026-12-31T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2026-12-31T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "SMU",
+          "medium": "SMU",
+          "short": "SMU"
+        },
+        "statEntityID": "away",
+        "teamID": "SMU_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "UCLA",
+          "medium": "UCLA",
+          "short": "UCLA"
+        },
+        "statEntityID": "home",
+        "teamID": "UCLA_NCAAF"
       }
     }
   },
