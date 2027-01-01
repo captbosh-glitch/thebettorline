@@ -841,6 +841,65 @@
       }
     }
   },
+  "1cnicVUx7Hhu9dzfyecQ": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-01T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#111111",
+          "primaryContrast": "#B5985A",
+          "secondary": "#B5985A",
+          "secondaryContrast": "#111111"
+        },
+        "names": {
+          "long": "Anaheim Ducks",
+          "medium": "Ducks",
+          "short": "ANA"
+        },
+        "statEntityID": "away",
+        "teamID": "ANAHEIM_DUCKS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "New Jersey Devils",
+          "medium": "Devils",
+          "short": "NJ"
+        },
+        "statEntityID": "home",
+        "teamID": "NEW_JERSEY_DEVILS_NHL"
+      }
+    }
+  },
   "2PC2xvgAnWzO3Trwk8Xr": {
     "league_id": "NHL",
     "starts_at": "2026-11-29T00:00:00.000Z",
@@ -1566,6 +1625,67 @@
       }
     }
   },
+  "3rYkt8cGgoGbG3UO2jF8": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFB81C",
+          "primaryContrast": "#041E42",
+          "secondary": "#041E42",
+          "secondaryContrast": "#FFB81C"
+        },
+        "names": {
+          "long": "Nashville Predators",
+          "medium": "Predators",
+          "short": "NSH"
+        },
+        "statEntityID": "away",
+        "teamID": "NASHVILLE_PREDATORS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CC0000",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CC0000"
+        },
+        "names": {
+          "long": "Carolina Hurricanes",
+          "medium": "Hurricanes",
+          "short": "CAR"
+        },
+        "statEntityID": "home",
+        "teamID": "CAROLINA_HURRICANES_NHL"
+      }
+    }
+  },
   "3uGHZZZuC8Hs4YaYfYCa": {
     "league_id": "NHL",
     "starts_at": "2026-10-03T01:00:00.000Z",
@@ -1930,6 +2050,67 @@
       }
     }
   },
+  "4zyMvCC0wcXt7h1O1Wve": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T02:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T02:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T02:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "New Jersey Devils",
+          "medium": "Devils",
+          "short": "NJ"
+        },
+        "statEntityID": "away",
+        "teamID": "NEW_JERSEY_DEVILS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#ACAEA9",
+          "primaryContrast": "#111111",
+          "secondary": "#111111",
+          "secondaryContrast": "#ACAEA9"
+        },
+        "names": {
+          "long": "Los Angeles Kings",
+          "medium": "Kings",
+          "short": "LA"
+        },
+        "statEntityID": "home",
+        "teamID": "LOS_ANGELES_KINGS_NHL"
+      }
+    }
+  },
   "5BOm0j27rGqgI2urQbfn": {
     "league_id": "NHL",
     "starts_at": "2026-11-28T00:30:00.000Z",
@@ -2114,6 +2295,65 @@
       }
     }
   },
+  "5ztnnBhXVQkrVzjCSPiH": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-01T20:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T20:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#111111",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#111111"
+        },
+        "names": {
+          "long": "Boston Bruins",
+          "medium": "Bruins",
+          "short": "BOS"
+        },
+        "statEntityID": "away",
+        "teamID": "BOSTON_BRUINS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CF0A2C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CF0A2C"
+        },
+        "names": {
+          "long": "Chicago Blackhawks",
+          "medium": "Blackhawks",
+          "short": "CHI"
+        },
+        "statEntityID": "home",
+        "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      }
+    }
+  },
   "607cWG5dKXwklr925mhN": {
     "league_id": "NHL",
     "starts_at": "2026-11-29T00:00:00.000Z",
@@ -2236,6 +2476,65 @@
       }
     }
   },
+  "6W5RU0B0wrGvt85hH0ex": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-01T19:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T19:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#C8102E",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#041E42",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Florida Panthers",
+          "medium": "Panthers",
+          "short": "FLA"
+        },
+        "statEntityID": "away",
+        "teamID": "FLORIDA_PANTHERS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFB81C",
+          "primaryContrast": "#041E42",
+          "secondary": "#041E42",
+          "secondaryContrast": "#FFB81C"
+        },
+        "names": {
+          "long": "Nashville Predators",
+          "medium": "Predators",
+          "short": "NSH"
+        },
+        "statEntityID": "home",
+        "teamID": "NASHVILLE_PREDATORS_NHL"
+      }
+    }
+  },
   "6iPJBPRlYmC7K0jtiwNT": {
     "league_id": "NHL",
     "starts_at": "2026-10-02T01:00:00.000Z",
@@ -2349,6 +2648,67 @@
         },
         "statEntityID": "home",
         "teamID": "SEATTLE_KRAKEN_NHL"
+      }
+    }
+  },
+  "70uRm9lDi4aQ6w9iH0Ig": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-02T18:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T21:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-02T18:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#AF1E2D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#192168",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Montr\u00e9al Canadiens",
+          "medium": "Canadiens",
+          "short": "MTL"
+        },
+        "statEntityID": "away",
+        "teamID": "MONTREAL_CANADIENS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#C8102E",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#041E42",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Florida Panthers",
+          "medium": "Panthers",
+          "short": "FLA"
+        },
+        "statEntityID": "home",
+        "teamID": "FLORIDA_PANTHERS_NHL"
       }
     }
   },
@@ -3317,6 +3677,67 @@
       }
     }
   },
+  "96a3iQq326FofvsCldZp": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F3BC52",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Calgary Flames",
+          "medium": "Flames",
+          "short": "CGY"
+        },
+        "statEntityID": "away",
+        "teamID": "CALGARY_FLAMES_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#041E41",
+          "primaryContrast": "#8E9090",
+          "secondary": "#8E9090",
+          "secondaryContrast": "#041E41"
+        },
+        "names": {
+          "long": "Winnipeg Jets",
+          "medium": "Jets",
+          "short": "WPG"
+        },
+        "statEntityID": "home",
+        "teamID": "WINNIPEG_JETS_NHL"
+      }
+    }
+  },
   "9FCVu9NwfhwBfu5jwUji": {
     "league_id": "NHL",
     "starts_at": "2026-10-08T23:00:00.000Z",
@@ -3675,6 +4096,61 @@
       }
     }
   },
+  "A7h57TvgnP4r5RWPEZOj": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T03:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Utah Mammoth",
+          "medium": "Mammoth",
+          "short": "UTA"
+        },
+        "statEntityID": "away",
+        "teamID": "UTAH_HOCKEY_CLUB_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#001F5B",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#008852",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Vancouver Canucks",
+          "medium": "Canucks",
+          "short": "VAN"
+        },
+        "statEntityID": "home",
+        "teamID": "VANCOUVER_CANUCKS_NHL"
+      }
+    }
+  },
   "AT8TtotXo9QfrBJdl5yr": {
     "league_id": "NHL",
     "starts_at": "2026-11-26T00:00:00.000Z",
@@ -3733,6 +4209,67 @@
         },
         "statEntityID": "home",
         "teamID": "BOSTON_BRUINS_NHL"
+      }
+    }
+  },
+  "AU6upJIigBLu795ps88e": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T01:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CF0A2C",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#CF0A2C"
+        },
+        "names": {
+          "long": "Chicago Blackhawks",
+          "medium": "Blackhawks",
+          "short": "CHI"
+        },
+        "statEntityID": "away",
+        "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006847",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#111111",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Dallas Stars",
+          "medium": "Stars",
+          "short": "DAL"
+        },
+        "statEntityID": "home",
+        "teamID": "DALLAS_STARS_NHL"
       }
     }
   },
@@ -4634,6 +5171,67 @@
         },
         "statEntityID": "home",
         "teamID": "COLUMBUS_BLUE_JACKETS_NHL"
+      }
+    }
+  },
+  "D7ZQh6CjL6g3zAHd84lz": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#002868",
+          "secondary": "#002868",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Toronto Maple Leafs",
+          "medium": "Maple Leafs",
+          "short": "TOR"
+        },
+        "statEntityID": "away",
+        "teamID": "TORONTO_MAPLE_LEAFS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006D75",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#EA7200",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "San Jose Sharks",
+          "medium": "Sharks",
+          "short": "SJ"
+        },
+        "statEntityID": "home",
+        "teamID": "SAN_JOSE_SHARKS_NHL"
       }
     }
   },
@@ -5779,6 +6377,67 @@
       }
     }
   },
+  "GoRfigpp3sD2kvsGvTeE": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Ottawa Senators",
+          "medium": "Senators",
+          "short": "OTT"
+        },
+        "statEntityID": "away",
+        "teamID": "OTTAWA_SENATORS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#D42329",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#041E41",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Washington Capitals",
+          "medium": "Capitals",
+          "short": "WSH"
+        },
+        "statEntityID": "home",
+        "teamID": "WASHINGTON_CAPITALS_NHL"
+      }
+    }
+  },
   "GpOWGKMgIICFqhIobzFO": {
     "league_id": "NHL",
     "starts_at": "2026-12-02T00:00:00.000Z",
@@ -6489,6 +7148,65 @@
         },
         "statEntityID": "home",
         "teamID": "COLUMBUS_BLUE_JACKETS_NHL"
+      }
+    }
+  },
+  "KbAyS7Lt0yef0ADpAaUO": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-01T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#024930",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#AF1E24",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Minnesota Wild",
+          "medium": "Wild",
+          "short": "MIN"
+        },
+        "statEntityID": "away",
+        "teamID": "MINNESOTA_WILD_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#000000",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Pittsburgh Penguins",
+          "medium": "Penguins",
+          "short": "PIT"
+        },
+        "statEntityID": "home",
+        "teamID": "PITTSBURGH_PENGUINS_NHL"
       }
     }
   },
@@ -9726,6 +10444,67 @@
       }
     }
   },
+  "UTtXjJafJtEhByBMeU5F": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#002F87",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#002F87"
+        },
+        "names": {
+          "long": "St. Louis Blues",
+          "medium": "Blues",
+          "short": "STL"
+        },
+        "statEntityID": "away",
+        "teamID": "ST_LOUIS_BLUES_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#024930",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#AF1E24",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Minnesota Wild",
+          "medium": "Wild",
+          "short": "MIN"
+        },
+        "statEntityID": "home",
+        "teamID": "MINNESOTA_WILD_NHL"
+      }
+    }
+  },
   "UeN484fVGPt2vJE9bRe2": {
     "league_id": "NHL",
     "starts_at": "2026-10-10T23:30:00.000Z",
@@ -9833,6 +10612,65 @@
           "primaryContrast": "#FFFFFF",
           "secondary": "#EA7200",
           "secondaryContrast": "#006D75"
+        },
+        "names": {
+          "long": "San Jose Sharks",
+          "medium": "Sharks",
+          "short": "SJ"
+        },
+        "statEntityID": "home",
+        "teamID": "SAN_JOSE_SHARKS_NHL"
+      }
+    }
+  },
+  "VU1HhFhMq7wmgoLEqr8A": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-01T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#F74902",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#F74902"
+        },
+        "names": {
+          "long": "Philadelphia Flyers",
+          "medium": "Flyers",
+          "short": "PHI"
+        },
+        "statEntityID": "away",
+        "teamID": "PHILADELPHIA_FLYERS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#006D75",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#EA7200",
+          "secondaryContrast": "#000000"
         },
         "names": {
           "long": "San Jose Sharks",
@@ -13385,6 +14223,67 @@
       }
     }
   },
+  "fPiQyuebOk5LPKpzIeOc": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-02T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T18:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-02T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FF4C00",
+          "primaryContrast": "#041E41",
+          "secondary": "#041E41",
+          "secondaryContrast": "#FF4C00"
+        },
+        "names": {
+          "long": "Edmonton Oilers",
+          "medium": "Oilers",
+          "short": "EDM"
+        },
+        "statEntityID": "away",
+        "teamID": "EDMONTON_OILERS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CE1126",
+          "secondary": "#CE1126",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Detroit Red Wings",
+          "medium": "Red Wings",
+          "short": "DET"
+        },
+        "statEntityID": "home",
+        "teamID": "DETROIT_RED_WINGS_NHL"
+      }
+    }
+  },
   "fXvn2xCZl1fCVImsuGVZ": {
     "league_id": "NHL",
     "starts_at": "2026-11-06T00:00:00.000Z",
@@ -13739,6 +14638,67 @@
         },
         "statEntityID": "home",
         "teamID": "LOS_ANGELES_KINGS_NHL"
+      }
+    }
+  },
+  "gzOr430y9EeIrRjd4SC2": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#111111",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#111111"
+        },
+        "names": {
+          "long": "Boston Bruins",
+          "medium": "Bruins",
+          "short": "BOS"
+        },
+        "statEntityID": "away",
+        "teamID": "BOSTON_BRUINS_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CE1126",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#002654",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "long": "Columbus Blue Jackets",
+          "medium": "Blue Jackets",
+          "short": "CBJ"
+        },
+        "statEntityID": "home",
+        "teamID": "COLUMBUS_BLUE_JACKETS_NHL"
       }
     }
   },
@@ -15122,6 +16082,67 @@
       }
     }
   },
+  "lQQ26oVTTK3AIBFjgmZE": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T00:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#002654",
+          "primaryContrast": "#FCB514",
+          "secondary": "#FCB514",
+          "secondaryContrast": "#002654"
+        },
+        "names": {
+          "long": "Buffalo Sabres",
+          "medium": "Sabres",
+          "short": "BUF"
+        },
+        "statEntityID": "away",
+        "teamID": "BUFFALO_SABRES_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#00205B",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#00205B"
+        },
+        "names": {
+          "long": "Tampa Bay Lightning",
+          "medium": "Lightning",
+          "short": "TB"
+        },
+        "statEntityID": "home",
+        "teamID": "TAMPA_BAY_LIGHTNING_NHL"
+      }
+    }
+  },
   "lXbGKXEbfQYJJlKPIjhh": {
     "league_id": "NHL",
     "starts_at": "2026-10-03T00:00:00.000Z",
@@ -15483,6 +16504,61 @@
         },
         "statEntityID": "home",
         "teamID": "CHICAGO_BLACKHAWKS_NHL"
+      }
+    }
+  },
+  "n7yF2486I8eHB6fr0v74": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T03:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#00539B",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#F47D30",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "New York Islanders",
+          "medium": "Islanders",
+          "short": "NYI"
+        },
+        "statEntityID": "away",
+        "teamID": "NEW_YORK_ISLANDERS_NHL"
+      },
+      "home": {
+        "names": {
+          "long": "Seattle Kraken",
+          "medium": "Kraken",
+          "short": "SEA"
+        },
+        "statEntityID": "home",
+        "teamID": "SEATTLE_KRAKEN_NHL"
       }
     }
   },
@@ -16929,6 +18005,67 @@
         },
         "statEntityID": "home",
         "teamID": "MINNESOTA_WILD_NHL"
+      }
+    }
+  },
+  "u1AYdKZ1XEVOKWs8AtLs": {
+    "league_id": "NHL",
+    "starts_at": "2027-01-03T03:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T03:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T03:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#6F263D",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#6F263D",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Colorado Avalanche",
+          "medium": "Avalanche",
+          "short": "COL"
+        },
+        "statEntityID": "away",
+        "teamID": "COLORADO_AVALANCHE_NHL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#333F42",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#B4975A",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Vegas Golden Knights",
+          "medium": "Golden Knights",
+          "short": "VGK"
+        },
+        "statEntityID": "home",
+        "teamID": "VEGAS_GOLDEN_KNIGHTS_NHL"
       }
     }
   },

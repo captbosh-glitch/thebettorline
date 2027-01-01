@@ -1669,6 +1669,53 @@
       }
     }
   },
+  "34ZxbckEt5015XV5Y8vV": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-02T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-02T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Ohio",
+          "medium": "Ohio",
+          "short": "OHIO"
+        },
+        "statEntityID": "away",
+        "teamID": "OHIO_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "North Dakota State",
+          "medium": "North Dakota State",
+          "short": "NDSU"
+        },
+        "statEntityID": "home",
+        "teamID": "NORTH_DAKOTA_STATE_NCAAF"
+      }
+    }
+  },
   "37Xm29Kmci0CWWz8zhmu": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-07T23:00:00.000Z",
@@ -1761,6 +1808,59 @@
         },
         "statEntityID": "home",
         "teamID": "NORTHERN_COLORADO_NCAAF"
+      }
+    }
+  },
+  "3EKALMbfg6TrP1WrWWBB": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-02T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-02T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CC5400",
+          "secondary": "#CC5400",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "long": "Texas",
+          "medium": "Texas",
+          "short": "TEX"
+        },
+        "statEntityID": "away",
+        "teamID": "TEXAS_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Wake Forest",
+          "medium": "Wake Forest",
+          "short": "WAKE"
+        },
+        "statEntityID": "home",
+        "teamID": "WAKE_FOREST_NCAAF"
       }
     }
   },
@@ -8631,6 +8731,53 @@
       }
     }
   },
+  "E5MZyvNaQ4ZUfmYUugPI": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-02T17:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-02T17:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Oklahoma",
+          "medium": "Oklahoma",
+          "short": "OKLA"
+        },
+        "statEntityID": "away",
+        "teamID": "OKLAHOMA_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Wisconsin",
+          "medium": "Wisconsin",
+          "short": "WISC"
+        },
+        "statEntityID": "home",
+        "teamID": "WISCONSIN_NCAAF"
+      }
+    }
+  },
   "EH0g6wfLI1IprJUG3ysI": {
     "league_id": "NCAAF",
     "starts_at": "2026-11-28T17:00:00.000Z",
@@ -13983,6 +14130,53 @@
       }
     }
   },
+  "N7Z5Pxdy8kdgy1MgUtO5": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-03T00:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-03T00:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Iowa State",
+          "medium": "Iowa State",
+          "short": "ISU"
+        },
+        "statEntityID": "away",
+        "teamID": "IOWA_STATE_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "LSU",
+          "medium": "LSU Tigers",
+          "short": "LSU"
+        },
+        "statEntityID": "home",
+        "teamID": "LSU_NCAAF"
+      }
+    }
+  },
   "N8C3dZUCd4PsnkTsJDF3": {
     "league_id": "NCAAF",
     "starts_at": "2026-10-17T23:00:00.000Z",
@@ -18320,6 +18514,53 @@
         },
         "statEntityID": "home",
         "teamID": "TULSA_NCAAF"
+      }
+    }
+  },
+  "U2PGdZeKmc1f0lAcqBpS": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-01T21:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-01T21:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "BYU",
+          "medium": "BYU",
+          "short": "BYU"
+        },
+        "statEntityID": "away",
+        "teamID": "BYU_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Georgia",
+          "medium": "Georgia Bulldogs",
+          "short": "UGA"
+        },
+        "statEntityID": "home",
+        "teamID": "GEORGIA_NCAAF"
       }
     }
   },
@@ -23303,6 +23544,53 @@
         },
         "statEntityID": "home",
         "teamID": "FORDHAM_NCAAF"
+      }
+    }
+  },
+  "cGm1cjffxMeocxRRLjXO": {
+    "league_id": "NCAAF",
+    "starts_at": "2027-01-02T20:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-02T20:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "names": {
+          "long": "Memphis",
+          "medium": "Memphis",
+          "short": "MEM"
+        },
+        "statEntityID": "away",
+        "teamID": "MEMPHIS_NCAAF"
+      },
+      "home": {
+        "names": {
+          "long": "Louisiana Tech",
+          "medium": "Louisiana Tech",
+          "short": "LT"
+        },
+        "statEntityID": "home",
+        "teamID": "LOUISIANA_TECH_NCAAF"
       }
     }
   },

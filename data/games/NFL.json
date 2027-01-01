@@ -1263,6 +1263,71 @@
       }
     }
   },
+  "C0z8aVpLreYkZG7FVsD5": {
+    "league_id": "NFL",
+    "starts_at": "2027-01-02T21:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T18:00:00.000Z",
+        "2027-01-03T00:00:00.000Z",
+        "2027-01-05T18:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-02T21:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#5A1414",
+          "primaryContrast": "#FFB612",
+          "secondary": "#FFB612",
+          "secondaryContrast": "#5A1414"
+        },
+        "names": {
+          "location": "Washington",
+          "long": "Washington Commanders",
+          "medium": "Commanders",
+          "short": "WAS"
+        },
+        "statEntityID": "away",
+        "teamID": "WASHINGTON_COMMANDERS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#01839B",
+          "primaryContrast": "#000000",
+          "secondary": "#2B2D22",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Jacksonville",
+          "long": "Jacksonville Jaguars",
+          "medium": "Jaguars",
+          "short": "JAX"
+        },
+        "statEntityID": "home",
+        "teamID": "JACKSONVILLE_JAGUARS_NFL"
+      }
+    }
+  },
   "CSgAMAmkmcdhFTLCtqZT": {
     "league_id": "NFL",
     "starts_at": "2026-11-30T01:20:00.000Z",
@@ -2167,6 +2232,71 @@
         },
         "statEntityID": "home",
         "teamID": "WASHINGTON_COMMANDERS_NFL"
+      }
+    }
+  },
+  "SxFYsu8JwI8WfOrYrQqF": {
+    "league_id": "NFL",
+    "starts_at": "2027-01-03T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [
+        "2027-01-02T18:00:00.000Z",
+        "2027-01-03T00:00:00.000Z",
+        "2027-01-05T18:00:00.000Z"
+      ],
+      "started": false,
+      "startsAt": "2027-01-03T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#AA0114",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#AA0114"
+        },
+        "names": {
+          "location": "Kansas City",
+          "long": "Kansas City Chiefs",
+          "medium": "Chiefs",
+          "short": "KC"
+        },
+        "statEntityID": "away",
+        "teamID": "KANSAS_CITY_CHIEFS_NFL"
+      },
+      "home": {
+        "colors": {
+          "primary": "#3289CE",
+          "primaryContrast": "#000000",
+          "secondary": "#FFC20E",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Los Angeles",
+          "long": "Los Angeles Chargers",
+          "medium": "Chargers",
+          "short": "LAC"
+        },
+        "statEntityID": "home",
+        "teamID": "LOS_ANGELES_CHARGERS_NFL"
       }
     }
   },
