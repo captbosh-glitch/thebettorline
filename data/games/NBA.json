@@ -6168,6 +6168,67 @@
       }
     }
   },
+  "Mq0IIFqsfxsPkY6otkb7": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-03T22:30:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-03T22:30:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#008CA8",
+          "primaryContrast": "#1D1160",
+          "secondary": "#1D1160",
+          "secondaryContrast": "#008CA8"
+        },
+        "names": {
+          "location": "Charlotte",
+          "long": "Charlotte Hornets",
+          "medium": "Hornets",
+          "short": "CHA"
+        },
+        "statEntityID": "away",
+        "teamID": "CHARLOTTE_HORNETS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#00471B",
+          "primaryContrast": "#EEE1C6",
+          "secondary": "#EEE1C6",
+          "secondaryContrast": "#00471B"
+        },
+        "names": {
+          "location": "Milwaukee",
+          "long": "Milwaukee Bucks",
+          "medium": "Bucks",
+          "short": "MIL"
+        },
+        "statEntityID": "home",
+        "teamID": "MILWAUKEE_BUCKS_NBA"
+      }
+    }
+  },
   "MtHfKU0HU2kJdEJwfngv": {
     "league_id": "NBA",
     "starts_at": "2026-12-31T21:00:00.000Z",
@@ -7389,6 +7450,67 @@
         },
         "statEntityID": "home",
         "teamID": "ATLANTA_HAWKS_NBA"
+      }
+    }
+  },
+  "U1uA6SLuv8euH9j2zrJ3": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-04T01:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-04T01:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#724C9F",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#8E9090",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Sacramento",
+          "long": "Sacramento Kings",
+          "medium": "Kings",
+          "short": "SAC"
+        },
+        "statEntityID": "away",
+        "teamID": "SACRAMENTO_KINGS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#3479BC",
+          "primaryContrast": "#000000",
+          "secondary": "#3479BC",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Oklahoma City",
+          "long": "Oklahoma City Thunder",
+          "medium": "Thunder",
+          "short": "OKC"
+        },
+        "statEntityID": "home",
+        "teamID": "OKLAHOMA_CITY_THUNDER_NBA"
       }
     }
   },
@@ -8856,6 +8978,128 @@
       }
     }
   },
+  "aN7LFqiZK0so6CHP2qeR": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-04T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-04T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#A6AFAF",
+          "primaryContrast": "#000000",
+          "secondary": "#000000",
+          "secondaryContrast": "#A6AFAF"
+        },
+        "names": {
+          "location": "San Antonio",
+          "long": "San Antonio Spurs",
+          "medium": "Spurs",
+          "short": "SAS"
+        },
+        "statEntityID": "away",
+        "teamID": "SAN_ANTONIO_SPURS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#005083",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#FFFFFF",
+          "secondaryContrast": "#005083"
+        },
+        "names": {
+          "location": "Minnesota",
+          "long": "Minnesota Timberwolves",
+          "medium": "Timberwolves",
+          "short": "MIN"
+        },
+        "statEntityID": "home",
+        "teamID": "MINNESOTA_TIMBERWOLVES_NBA"
+      }
+    }
+  },
+  "aWjZfsH3GHXv3F8fyXwC": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-04T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-04T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#871539",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Cleveland",
+          "long": "Cleveland Cavaliers",
+          "medium": "Cavaliers",
+          "short": "CLE"
+        },
+        "statEntityID": "away",
+        "teamID": "CLEVELAND_CAVALIERS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#FFFFFF",
+          "primaryContrast": "#CE1141",
+          "secondary": "#CE1141",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Houston",
+          "long": "Houston Rockets",
+          "medium": "Rockets",
+          "short": "HOU"
+        },
+        "statEntityID": "home",
+        "teamID": "HOUSTON_ROCKETS_NBA"
+      }
+    }
+  },
   "afiBrs2hSL3qv2FnKtJ0": {
     "league_id": "NBA",
     "starts_at": "2026-12-02T01:00:00.000Z",
@@ -9219,6 +9463,67 @@
         },
         "statEntityID": "home",
         "teamID": "DALLAS_MAVERICKS_NBA"
+      }
+    }
+  },
+  "bzMPld28W368hzh8lyMu": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-04T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-04T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#006BB6",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#ED174C",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "LA",
+          "long": "Los Angeles Clippers",
+          "medium": "Clippers",
+          "short": "LAC"
+        },
+        "statEntityID": "away",
+        "teamID": "LA_CLIPPERS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#F5002F",
+          "primaryContrast": "#000000",
+          "secondary": "#002566",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Washington",
+          "long": "Washington Wizards",
+          "medium": "Wizards",
+          "short": "WAS"
+        },
+        "statEntityID": "home",
+        "teamID": "WASHINGTON_WIZARDS_NBA"
       }
     }
   },
@@ -10812,6 +11117,67 @@
       }
     }
   },
+  "kWU7k3QW3yXroo4AqNDa": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-03T23:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-03T23:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#6189B9",
+          "primaryContrast": "#000000",
+          "secondary": "#23375B",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Memphis",
+          "long": "Memphis Grizzlies",
+          "medium": "Grizzlies",
+          "short": "MEM"
+        },
+        "statEntityID": "away",
+        "teamID": "MEMPHIS_GRIZZLIES_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#007DC5",
+          "primaryContrast": "#000000",
+          "secondary": "#C4CED3",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Orlando",
+          "long": "Orlando Magic",
+          "medium": "Magic",
+          "short": "ORL"
+        },
+        "statEntityID": "home",
+        "teamID": "ORLANDO_MAGIC_NBA"
+      }
+    }
+  },
   "kmk23KyteuI8fSikvmP7": {
     "league_id": "NBA",
     "starts_at": "2026-11-12T00:00:00.000Z",
@@ -11421,6 +11787,67 @@
         },
         "statEntityID": "home",
         "teamID": "OKLAHOMA_CITY_THUNDER_NBA"
+      }
+    }
+  },
+  "n5g1ShJMfWh7MCUME0i2": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-03T22:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-03T22:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#006BB6",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#ED174C",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Detroit",
+          "long": "Detroit Pistons",
+          "medium": "Pistons",
+          "short": "DET"
+        },
+        "statEntityID": "away",
+        "teamID": "DETROIT_PISTONS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#4FA8FF",
+          "primaryContrast": "#000000",
+          "secondary": "#F3BB4B",
+          "secondaryContrast": "#000000"
+        },
+        "names": {
+          "location": "Denver",
+          "long": "Denver Nuggets",
+          "medium": "Nuggets",
+          "short": "DEN"
+        },
+        "statEntityID": "home",
+        "teamID": "DENVER_NUGGETS_NBA"
       }
     }
   },
@@ -13259,6 +13686,67 @@
         },
         "statEntityID": "home",
         "teamID": "HOUSTON_ROCKETS_NBA"
+      }
+    }
+  },
+  "uwZjJGwlDt52F96Oh7sK": {
+    "league_id": "NBA",
+    "starts_at": "2027-01-04T00:00:00.000Z",
+    "status": {
+      "cancelled": false,
+      "completed": false,
+      "currentPeriodID": "",
+      "delayed": false,
+      "displayLong": "Upcoming",
+      "displayShort": "",
+      "ended": false,
+      "finalized": false,
+      "hardStart": true,
+      "inBreak": false,
+      "live": false,
+      "oddsAvailable": true,
+      "oddsPresent": true,
+      "periods": {
+        "ended": [],
+        "started": []
+      },
+      "previousPeriodID": "",
+      "previousStartsAt": [],
+      "started": false,
+      "startsAt": "2027-01-04T00:00:00.000Z"
+    },
+    "teams": {
+      "away": {
+        "colors": {
+          "primary": "#FDB927",
+          "primaryContrast": "#552582",
+          "secondary": "#552582",
+          "secondaryContrast": "#FDB927"
+        },
+        "names": {
+          "location": "Los Angeles",
+          "long": "Los Angeles Lakers",
+          "medium": "Lakers",
+          "short": "LAL"
+        },
+        "statEntityID": "away",
+        "teamID": "LOS_ANGELES_LAKERS_NBA"
+      },
+      "home": {
+        "colors": {
+          "primary": "#CE1141",
+          "primaryContrast": "#FFFFFF",
+          "secondary": "#000000",
+          "secondaryContrast": "#FFFFFF"
+        },
+        "names": {
+          "location": "Toronto",
+          "long": "Toronto Raptors",
+          "medium": "Raptors",
+          "short": "TOR"
+        },
+        "statEntityID": "home",
+        "teamID": "TORONTO_RAPTORS_NBA"
       }
     }
   },

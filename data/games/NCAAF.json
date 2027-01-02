@@ -1813,7 +1813,7 @@
   },
   "3EKALMbfg6TrP1WrWWBB": {
     "league_id": "NCAAF",
-    "starts_at": "2027-01-02T01:00:00.000Z",
+    "starts_at": "2027-01-02T21:00:00.000Z",
     "status": {
       "cancelled": false,
       "completed": false,
@@ -1833,9 +1833,11 @@
         "started": []
       },
       "previousPeriodID": "",
-      "previousStartsAt": [],
+      "previousStartsAt": [
+        "2027-01-02T01:00:00.000Z"
+      ],
       "started": false,
-      "startsAt": "2027-01-02T01:00:00.000Z"
+      "startsAt": "2027-01-02T21:00:00.000Z"
     },
     "teams": {
       "away": {
@@ -14132,7 +14134,7 @@
   },
   "N7Z5Pxdy8kdgy1MgUtO5": {
     "league_id": "NCAAF",
-    "starts_at": "2027-01-03T00:30:00.000Z",
+    "starts_at": "2027-01-03T00:50:00.000Z",
     "status": {
       "cancelled": false,
       "completed": false,
@@ -14152,9 +14154,11 @@
         "started": []
       },
       "previousPeriodID": "",
-      "previousStartsAt": [],
+      "previousStartsAt": [
+        "2027-01-03T00:30:00.000Z"
+      ],
       "started": false,
-      "startsAt": "2027-01-03T00:30:00.000Z"
+      "startsAt": "2027-01-03T00:50:00.000Z"
     },
     "teams": {
       "away": {
@@ -23549,7 +23553,7 @@
   },
   "cGm1cjffxMeocxRRLjXO": {
     "league_id": "NCAAF",
-    "starts_at": "2027-01-02T20:30:00.000Z",
+    "starts_at": "2027-01-02T21:00:00.000Z",
     "status": {
       "cancelled": false,
       "completed": false,
@@ -23569,9 +23573,11 @@
         "started": []
       },
       "previousPeriodID": "",
-      "previousStartsAt": [],
+      "previousStartsAt": [
+        "2027-01-02T20:30:00.000Z"
+      ],
       "started": false,
-      "startsAt": "2027-01-02T20:30:00.000Z"
+      "startsAt": "2027-01-02T21:00:00.000Z"
     },
     "teams": {
       "away": {

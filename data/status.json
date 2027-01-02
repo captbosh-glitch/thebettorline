@@ -1,32 +1,32 @@
 {
   "MLB": {
-    "last_error": null,
-    "last_error_at": null,
+    "last_error": "Rate limited on /events after retries",
+    "last_error_at": "2027-01-02T14:09:20Z",
     "last_success_at": "2027-01-01T18:46:33Z"
   },
   "NBA": {
     "last_error": null,
     "last_error_at": null,
-    "last_success_at": "2027-01-01T18:46:33Z"
+    "last_success_at": "2027-01-02T14:09:20Z"
   },
   "NCAAB": {
     "last_error": null,
     "last_error_at": null,
-    "last_success_at": "2027-01-01T18:46:33Z"
+    "last_success_at": "2027-01-02T14:09:20Z"
   },
   "NCAAF": {
     "last_error": null,
     "last_error_at": null,
-    "last_success_at": "2027-01-01T18:46:33Z"
+    "last_success_at": "2027-01-02T14:09:20Z"
   },
   "NFL": {
     "last_error": null,
     "last_error_at": null,
-    "last_success_at": "2027-01-01T18:46:33Z"
+    "last_success_at": "2027-01-02T14:09:20Z"
   },
   "NHL": {
-    "last_error": null,
-    "last_error_at": null,
+    "last_error": "Rate limited on /events after retries",
+    "last_error_at": "2027-01-02T14:09:20Z",
     "last_success_at": "2027-01-01T18:46:33Z"
   }
 }

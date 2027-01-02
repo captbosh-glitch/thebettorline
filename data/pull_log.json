@@ -1612,5 +1612,65 @@
     "pull_time_label": "14:00",
     "trigger": "schedule",
     "ts": "2027-01-01T18:46:33Z"
+  },
+  {
+    "api_calls_used": 17,
+    "errors": [
+      {
+        "error": "Rate limited on /events after retries",
+        "league_id": "NHL"
+      },
+      {
+        "error": "Rate limited on /events after retries",
+        "league_id": "MLB"
+      }
+    ],
+    "is_morning": true,
+    "leagues": [
+      {
+        "games_found": 14,
+        "grading": {
+          "graded": 0,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NFL",
+        "snapshot_rows": 312
+      },
+      {
+        "games_found": 5,
+        "grading": {
+          "graded": 2,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NCAAF",
+        "snapshot_rows": 85
+      },
+      {
+        "games_found": 18,
+        "grading": {
+          "graded": 6,
+          "missing_closing_line": 0,
+          "missing_score": 0
+        },
+        "league_id": "NBA",
+        "snapshot_rows": 240
+      },
+      {
+        "games_found": 162,
+        "grading": {
+          "graded": 34,
+          "missing_closing_line": 21,
+          "missing_score": 0
+        },
+        "league_id": "NCAAB",
+        "snapshot_rows": 2962
+      }
+    ],
+    "note": null,
+    "pull_time_label": "09:00",
+    "trigger": "schedule",
+    "ts": "2027-01-02T14:09:20Z"
   }
 ]
